@@ -1,3 +1,4 @@
-# CPU-only test and lint tooling (no model, GPU, network, or API key needed).
 pytest==8.3.5
 ruff==0.11.13
+# benchmark v2 leakage checks (TF-IDF); pulls numpy and scipy
+scikit-learn==1.5.2
