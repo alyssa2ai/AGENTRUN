@@ -4,22 +4,21 @@
 \caption{\authorcaption{Parser behaviour on malformed outputs}}
 \label{tab:parser}
 \centering
-\setlength{\tabcolsep}{3pt}
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.4cm}*{4}{>{\raggedright\arraybackslash}p{2.0cm}}@{}}
+\small
+\begin{tabular}{@{}lcccc@{}}
 \toprule
-Output type & Single-pass server & Two-pass server & Single-pass + client re-parse & Two-pass + client re-parse \\
+Model output & Single-pass & Two-pass & Single + client & Two + client \\
 \midrule
-well formed single & recovered & recovered & recovered & recovered \\
-well formed parallel 2 & recovered & recovered & recovered & recovered \\
-missing close single & not recovered & not recovered & recovered (client) & recovered (client) \\
-missing close then repeated open & not recovered & not recovered & recovered (client) & recovered (client) \\
-first unclosed second closed & not recovered & not recovered & not recovered & not recovered \\
-nested arguments unclosed & not recovered & not recovered & not recovered & not recovered \\
-invalid json closed & not recovered & not recovered & not recovered & not recovered \\
-no name field closed & call with name=None (tool error) & not recovered & call with name=None (tool error) & not recovered \\
-bare json no tags & not recovered & not recovered & recovered (client) & recovered (client) \\
-unclosed name only no arguments & not recovered & recovered & not recovered & recovered \\
+well-formed, one call & yes & yes & yes & yes \\
+well-formed, two calls & yes & yes & yes & yes \\
+one call, no closing tag & no & no & yes (c) & yes (c) \\
+unclosed call, repeated opening tags & no & no & yes (c) & yes (c) \\
+unclosed call, then closed call & no & no & no & no \\
+unclosed, nested arguments & no & no & no & no \\
+closed, invalid JSON & no & no & no & no \\
+closed, no \texttt{name} field & err & no & err & no \\
+JSON call without tags & no & no & yes (c) & yes (c) \\
+unclosed, no arguments & no & yes & no & yes \\
 \bottomrule
 \end{tabular}
 \end{table}

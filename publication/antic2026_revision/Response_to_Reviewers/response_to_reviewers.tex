@@ -1,143 +1,123 @@
-% Response to reviewers -- ANTIC 2026, Paper 347 (TEMPLATE)
-% Reviewer comments are quoted verbatim from the decision e-mail of 30 Nov 2026.
-% Grey "Evidence" blocks are NOTES for the authors (numbers verified from result files);
-% delete them before sending. Red "Response" blocks must be written by the authors
-% (the conference forbids AI-/machine-generated content).
-% Table/figure numbers refer to the revised manuscript as compiled on 2026-12-01;
-% re-check them after your edits.
+% Response to the reviewers -- ANTIC 2026, Paper 347 (final)
 \documentclass[11pt]{article}
 \usepackage[margin=2.3cm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{xcolor}
 \usepackage[strings,nohyphen]{underscore}
-\usepackage{enumitem}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
+\setlength{\parskip}{5pt}
 \newcommand{\comment}[2]{\par\medskip\textbf{#1}\par\begin{quote}\itshape #2\end{quote}}
-\newcommand{\where}[1]{\textbf{Where in the paper:} #1\par}
-\newcommand{\evidence}[1]{{\color{gray}\small\textbf{Evidence (notes, delete before sending):} #1}\par}
-\newcommand{\response}{{\color{red}\textbf{Response:} [AUTHORS: write the response here.]}\par}
+\newcommand{\response}[1]{\textbf{Response.} #1\par}
+\newcommand{\changes}[1]{\textbf{Changes.} #1\par}
 \begin{document}
 
 \begin{center}
-{\large\textbf{Response to the Reviewers}}\\[2pt]
-Paper 347: \emph{A Trace-Level Case Study of Fine-Tuning Regression and Evaluation-Stack Confounds in a 7B Tool-Using Agent on a Small Benchmark}\\
-Alyssa L and Nagaratna B. Chittaragi
+{\large\textbf{Response to the Reviewers}}\\[4pt]
+Paper 347: \emph{A Trace-Level Case Study of Fine-Tuning Regression and Evaluation-Stack Confounds in a 7B Tool-Using Agent on a Small Benchmark}\\[2pt]
+Alyssa L and Nagaratna B. Chittaragi (corresponding author)\\
+Siddaganga Institute of Technology, Tumakuru, India
 \end{center}
 
-{\color{red}[AUTHORS: opening paragraph thanking the reviewers and summarising the revision. State how changes are highlighted (blue text in the revised PDF).]}
+We thank the reviewers for their careful reading and constructive comments. The reviewers agreed on the central gaps: the client-matched E4 had not been run, every condition was a single run on live tool data, V2 had not been tested on held-out tasks, and V1 and V2 differed in training configuration. We have run all of these experiments. All revisions are shown in blue in the revised manuscript, which remains within 15 pages.
 
-\evidence{Revision experiments, all run on 1 Dec 2026 on an NVIDIA L40 with the original evaluation client (\texttt{ft\_agent.py}) and MCP tool server (commit f9e6c60), greedy decoding, and frozen tool outputs captured on 1 Dec 2026. 40 official runs, 0 invalid, 0 live tool fetches during official runs. Historical results are unchanged.}
+\textbf{Summary of the revision experiments} (new Sect.~3.5 and Sects.~4.2--4.5). All new runs used the original evaluation client (\texttt{ft\_agent.py}), MCP server, tool code and tasks at the commit that recorded Base, V1 and V2, on one NVIDIA L40 GPU with greedy decoding.
+\begin{itemize}
+\item \emph{Frozen tool outputs.} Search and weather responses were captured once and replayed by exact request; all 40 reported runs used replay only, and no request ever received two different responses.
+\item \emph{Repeated runs.} Base and V2 were each run five times; raw generations were byte-identical across runs.
+\item \emph{Parser isolation.} Two parsers, one adapter, all other components verified identical: no task changed.
+\item \emph{Matched retraining.} 35 versus 46 trajectories under one recipe with three fixed seeds.
+\item \emph{Held-out set.} 24 new tasks with predicates fixed before evaluation.
+\end{itemize}
+These experiments changed the paper's conclusions, and we have rewritten the abstract, results, discussion and conclusion accordingly. Historical results are reported unchanged. The original V1 adapter weights could not be recovered (they existed only as a download from the Colab session and were lost when the storage holding them was reformatted), so the client-matched E4 was run with the closest available control; this is stated explicitly in the paper.
 
 %=====================================================================
 \section*{Reviewer 1}
 
 \comment{R1.1 (Required)}{Run the client-matched E4. Serve the V1 adapter behind the two-pass parser and score it with ft\_agent.py and MCP on the same day as the other conditions. The paper itself names this as the experiment that would isolate the parser. Without it, RQ2 is only partly answered.}
-\where{Sect.~3.5 (revision experiments), Table~6 (row ``Parser isolation''), Table~10, Sect.~6.}
-\evidence{The original V1 adapter weights were lost: trained in Colab temporary storage, downloaded as a zip to a laptop that was later reformatted; not on the HPC, Google Drive, e-mail or any local drive (all copies found hash to V2). The client-matched run with the original V1 weights therefore could not be run. Substitute: the matched-recipe 35-trajectory adapter D35\_seed42 served with the single-pass and with the two-pass parser, same client, MCP, tools, fixtures, schemas, libraries, GPU and day (verified from run manifests; only the parser source differs). Result: 22/22/22 vs 22/22/22, no task changed (+0/$-$0, McNemar $p=1.0$). This matches the prediction made from the code before the run: within the ft\_agent stack the two parsers behave identically on every realistic malformed output (Table~10).}
-\response
+\response{We agree that this was the central missing experiment. The original V1 weights were lost, so the run with exactly those weights is no longer possible, and we say so in Sect.~3.5 and Sect.~7. We ran the closest available control: one matched-recipe adapter trained on the same 35 trajectories (D35, seed 42), served behind the single-pass and behind the two-pass parser with the same \texttt{ft\_agent.py} client, MCP server, tools, schemas, frozen fixtures, libraries, GPU and day. The run manifests confirm that the parser source is the only difference. Both parsers scored 22/23 in all three runs, with no task changing ($+0/-0$, McNemar $p=1.0$). We had predicted this from the code before the run: the two-pass fallback stops at the first closing brace and therefore cannot recover any call with arguments, while the client re-parse in \texttt{ft\_agent.py} already recovers the unclosed single call under either parser (Table~3). Within this client, the parser change is inert.}
+\changes{New Sect.~3.5 (parser isolation), Sect.~4.3, Table~3, Table~6 (row ``Parser isolation''), Sect.~6, Sect.~7.}
 
 \comment{R1.2 (Required)}{Repeat runs per condition. Every condition is a single run with greedy decoding and live tool data, so run-to-run variance is unmeasured. Even 3--5 repeats would show whether the 18 vs 18 and 22 vs 18 gaps exceed noise.}
-\where{Table~5, Table~6, Fig.~3.}
-\evidence{Base\_rerun 22,22,22,22,22; V2\_rerun 22,22,22,22,22 (5 runs, fresh server per run). Raw model outputs byte-identical across runs (45/45 and 44/44 generations), so run-to-run variance is zero on this stack with frozen tools. Six matched-recipe adapters, 3 runs each, also identical across runs. Historical V1/E4 could not be repeated (V1 weights lost).}
-\response
+\response{We ran Base and V2 five times each, interleaved, with a fresh server process per run, and each of the six matched-recipe adapters three times. Every run gave the same pass count (Base 22,22,22,22,22; V2 22,22,22,22,22), and the raw generations were byte-identical across runs. With greedy decoding and frozen tools, run-to-run variance on a fixed stack is therefore zero, and pass$^k$ equals the single-run count. The variation that matters is across evaluation stacks: the same V2 weights scored 23/23 on the original Colab stack and 22/23 on the new one. We report pass counts for every run, pass$^k$ and paired McNemar tests on per-task majority outcomes, keeping the task as the unit of analysis.}
+\changes{Sect.~3.5, Sect.~3.6, Sect.~4.2, Tables~5 and~6, Sect.~6 (``Variance within and across stacks'').}
 
 \comment{R1.3 (Required)}{Freeze or log the tool outputs for the search and weather tasks. Live data is a known confound the paper cites, and seven tasks are scored on tool calls only because of it.}
-\where{Sect.~3.5; Table~5 (``Answer-verified'' column).}
-\evidence{51 frozen fixtures captured on 1 Dec 2026 (timestamp, host, SHA-256 per fixture); September responses are not recoverable in full (only 200-character previews were committed), so the fixtures are labelled as new captures. 1,052 fixture lookups across all runs, 0 conflicts. With frozen data, answers to the 7 tool-only tasks became checkable: answer-verified score (legacy23-av1) Base\_rerun 20/22, V2\_rerun 20/22; historical Base 19/21, V1 15/21, V2 20/21.}
-\response
+\response{The September responses cannot be recovered in full, because the committed results store only 200-character previews. We therefore captured new responses through the unchanged tool code by intercepting the providers' HTTP requests, and replayed them by exact request in every subsequent run. All reported runs used replay only; across 1,052 lookups no request received two different responses. Freezing also made the answers of the seven tool-only tasks checkable, which we use for a secondary answer-verified score (see R4.minor4).}
+\changes{Sect.~3.1, Sect.~3.5 (``Frozen tool outputs''), Table~5, Sect.~6 (practical check~3), Sect.~7.}
 
 \comment{R1.4 (Required)}{Evaluate V2 on a held-out set. V2's 23/23 comes from training data written after seeing V1's failures on the same 23 tasks. A small fresh set, written independently, would make that result informative. If that is not feasible, soften the V2 framing in the abstract and conclusion.}
-\where{Table~7; abstract; Sect.~6; Sect.~8.}
-\evidence{24-task held-out set with predicates fixed before evaluation (commit 1f44dbb); no exact or template overlap with the 35+11 training prompts or the 23 benchmark prompts (max char-TF-IDF 0.40). V2\_rerun 22,22,22 /24; Base\_rerun 21,21,21 /24. Post hoc: one V2 failure (Mars landing) is a correct answer missed by the phrase list (manual reading V2 23/24). Disclose: tasks written during the revision by an author aware of the V1 failure categories. Also: V2 itself scored 22/23 (not 23/23) when rerun on the L40 stack.}
-\response
+\response{We built a held-out set of 24 new tasks over the same four tools, with predicates committed before any model was evaluated. No task matches a training or benchmark prompt exactly or by template (maximum character $n$-gram TF-IDF similarity 0.40). V2 passed 22/24 and the base model 21/24, in every run. One V2 failure is a correct answer outside the pre-registered phrase list; read manually, the counts are 23 and 21. V2's advantage on unseen tasks is therefore one or two tasks. We also softened the V2 framing in the abstract, discussion and conclusion, and we state that the held-out tasks were written with knowledge of V1's failure categories, which limits their independence.}
+\changes{Sect.~3.5 (``Held-out set''), Sect.~4.5, Table~7, abstract, Sect.~6, Sect.~7, Sect.~8.}
 
 \comment{R1.5 (Required)}{Resolve the training-config confound. V1 and V2 differ in optimizer, gradient checkpointing and probably library versions, and no seeds were set. Either retrain V1 with V2's config or state clearly that the 11-trajectory effect cannot be separated from these changes.}
-\where{Sect.~3.2 and Table~2 (corrected seed row); Table~5; Table~6.}
-\evidence{Retrained both datasets (35 and 46 trajectories; the 46 = the 35 unchanged + 11) with V2's recipe, seeds 42/1/2 fixed before LoRA initialisation. D35: 22 in all seeds; D46: 21, 22, 21. In every seed D46 gains adversarial\_division\_by\_zero and loses multi\_three\_tools; all McNemar $p=1.0$. Under one recipe the 11 trajectories did not raise the pass count, and D35 did not reproduce V1's 18/23. Correction: V2's saved training arguments show the Trainer default seed 42 (applied after LoRA init), so ``no seeds were set'' applies to the script, not the run.}
-\response
+\response{We retrained on the 35 trajectories and on the 46 trajectories (the same 35 plus the 11 additions) with one recipe, that of V2, and seeds 42, 1 and 2 fixed before LoRA initialisation, so that both arms start from identical weights per seed. The 35-trajectory arm scored 22/23 for all seeds; the 46-trajectory arm scored 21, 22 and 21. In every seed the 11 trajectories gain \texttt{adversarial\_division\_by\_zero} and lose \texttt{multi\_three\_tools} through budget exhaustion ($p=1.0$ for each seed). Under a matched recipe, therefore, the 35 trajectories cause no regression and the 11 trajectories no improvement. We also corrected a statement about seeds: the saved V2 training arguments show that the trainer's default seed (42) was applied, but only after LoRA initialisation.}
+\changes{Sect.~3.2 and Table~2 (new column and corrected seed row), Sect.~3.5, Sect.~4.4, Tables~5 and~6, Sect.~6.}
 
 \comment{R1 (Minor)}{Task names are inconsistent (adversarial\_false\_premise in the text, adv\_false\_premise in Table 5 and Fig. 3).}
-\where{Table~8 (former Table~5) and Fig.~4 (former Fig.~3) now use full task names throughout.}
-\response
+\response{Fixed. Full task names are now used throughout, including the regenerated outcome figure (now Fig.~2) and the per-turn table (now Table~8).}
 
 \comment{R1 (Minor)}{A note on whether the benchmark and code are public would help, beyond the committed artifacts in [11].}
-\where{Sect.~7 (Reproducibility).}
-\evidence{github.com/alyssa2ai/AGENTRUN is public; commit a4a6976 resolves and contains the code, tasks, training data, results and E4 notebook. Note: a4a6976 is on branch public-sync-2026-11 only (recommend a release tag). The revision code and results are currently NOT public (local branch, not pushed) -- decide before claiming availability.}
-\response
+\response{The repository (code, benchmark, training data, historical result files and the E4 notebook) is public, and the cited commit resolves on GitHub; we re-verified this on 1 December 2026. The revision's harness, frozen fixtures, run records and adapters are available from the corresponding author. Both points are stated in Sect.~7.}
 
 \comment{R1 (Minor)}{Four tools and 23 tasks is very small. The cautionary framing is appropriate, but the title should say ``small'' or ``toy benchmark'' so it doesn't read as a general result.}
-\where{Title.}
-\response
+\response{The title now ends ``\ldots in a 7B Tool-Using Agent on a Small Benchmark''.}
 
 %=====================================================================
 \section*{Reviewer 2}
 
 \comment{R2}{The eight major comments are the most important. In particular, comments 3, 4, and 5 should be prioritised because they directly affect the validity of the experimental conclusions.}
-\evidence{No separate list of eight comments appears in the decision e-mail; the only numbered list of eight is Reviewer 4's ``Required revisions'' 1--5 and ``Minor revisions'' 6--8. Under that reading, 3 = search-related E4 flips, 4 = retraining with fixed seeds, 5 = calls per turn; see R4.Req3--Req5 below. Confirm with the chair if unsure.}
-\response
+\response{We read these as the eight numbered revisions listed by Reviewer~4, of which items 3--5 are the search-related E4 flips, retraining with fixed seeds, and per-turn tool calls. All eight are addressed below (R4, Required~1--5 and Minor~6--8), and the three prioritised items received new experiments or new analyses: Sect.~5 (search flips), Sect.~4.4 with Tables~2 and~6 (matched retraining) and Table~8 (per-turn calls).}
 
 %=====================================================================
 \section*{Reviewer 3}
 
 \comment{R3.W1}{Missing Control Experiment (Unresolved Attribution): In Section 3.5 and Section 6, the authors explicitly state that the clean, client-matched run (serving V1 behind the two-pass parser on the ft\_agent.py/MCP stack) has not been performed. Leaving the central experimental confound unresolved rather than running a 23-task inference pass is a major gap for an empirical paper.}
-\where{As R1.1.}
-\response
+\response{Please see our response to R1.1. The parser-isolation experiment is now reported (Sect.~4.3), and the attribution is resolved for this client: the parser has no measurable effect.}
 
-\comment{R3.W2}{Extremely Small Benchmark \& Non-Significant Outcomes: With $N=23$ tasks (where 16 tasks pass in every condition and only 7 tasks discriminate between models), none of the pairwise transitions reaches statistical significance at $\alpha = 0.05$ ($p = 0.125$ for Base vs. V1; $p = 0.0625$ for E4/V1 vs. V2).}
-\where{Title; Table~6; Sect.~7.}
-\evidence{All new paired comparisons also non-significant (all $p=1.0$); held-out set adds 24 tasks but is reported separately.}
-\response
+\comment{R3.W2}{Extremely Small Benchmark \& Non-Significant Outcomes: With $N=23$ tasks [\ldots] none of the pairwise transitions reaches statistical significance at $\alpha = 0.05$.}
+\response{We agree, and the paper does not claim significance. The title now states that the benchmark is small. All new paired comparisons are reported with exact McNemar tests (Table~6) and are also non-significant. The repeated runs remove run-to-run uncertainty but not task-sampling uncertainty, which we state in Sect.~7. The held-out set adds 24 tasks and is reported separately.}
 
 \comment{R3.W3}{Single-Run Evaluation Without Seed or Live-API Variance: Every condition was executed once without fixed random seeds, and two tools (web\_search and get\_weather) queried live external APIs across dates two weeks apart, making run-to-run stochasticity impossible to separate from model behavior.}
-\where{As R1.2, R1.3, R1.5.}
-\response
+\response{Please see our responses to R1.2 (repeated runs, which show zero within-stack variance), R1.3 (frozen tool outputs) and R1.5 (fixed seeds, applied before LoRA initialisation).}
 
 %=====================================================================
 \section*{Reviewer 4}
 
-\comment{R4.M1 / Req.~1}{The central question is left unanswered even though answering it would be cheap. [\ldots] Please run it.}
-\where{As R1.1.}
-\response
+\comment{R4.M1 / Required 1}{The central question is left unanswered even though answering it would be cheap. [\ldots] Please run it.}
+\response{Please see our response to R1.1.}
 
-\comment{R4.M2 / Req.~2}{Each condition was run only once. [\ldots] Please run several repeats per condition (or report pass\^{}k as in tau-bench), and freeze or record tool outputs so that reruns are comparable.}
-\where{As R1.2 and R1.3; pass\textsuperscript{$k$} reported in Table~5.}
-\response
+\comment{R4.M2 / Required 2}{Each condition was run only once. [\ldots] Please run several repeats per condition (or report pass\^{}k as in tau-bench), and freeze or record tool outputs so that reruns are comparable.}
+\response{Please see our responses to R1.2 and R1.3. pass$^k$ is reported in Table~5.}
 
-\comment{R4.M3 / Req.~3}{The E4 flips have a simpler candidate explanation that the paper doesn't discuss. All four tasks that flipped in E4 [\ldots] call web\_search. [\ldots] Please report how many of the 23 tasks use search and discuss this directly.}
-\where{Table~9; Sect.~5.}
-\evidence{7 of 23 tasks require web\_search; all 4 E4 flips are among them; if 4 tasks were drawn at random the probability that all fall in the search set is 0.0040 (descriptive, post hoc). The historical E4 records hold no tool calls or observations, so the flips cannot be traced to particular search results. On the frozen stack the parser has no effect (R1.1).}
-\response
+\comment{R4.M3 / Required 3}{The E4 flips have a simpler candidate explanation that the paper doesn't discuss. All four tasks that flipped in E4 [\ldots] call web\_search. [\ldots] Please report how many of the 23 tasks use search and discuss this directly.}
+\response{Seven of the 23 tasks require web search (Sect.~3.1), and all four E4 flips are among them. For four tasks drawn at random this would happen with probability 0.004; we report this as a post hoc, descriptive figure. Together with the parser-isolation result, this points to the notebook's search tool, the live search results two weeks later or the notebook's handling of tool results, not to the parser. The historical E4 records contain no tool calls or observations, so the search results E4 received cannot be inspected; we state this directly. The notebook's run without a working search key (13/23) shows that the search component alone can move the result substantially.}
+\changes{Sect.~3.1, Sect.~5 (``Search-related E4 flips''), Sect.~6.}
 
 \comment{R4.M4}{The contribution is limited. [\ldots] the experiments in points 1 and 2 would turn a cautionary story into a measured result.}
-\where{Sect.~1 (contributions), Sect.~6, Sect.~8.}
-\response
+\response{We agree, and the revision now contains these measurements: zero within-stack variance but a one-task change across stacks, an inert parser, no effect of the 11 trajectories under a matched recipe, and a one- or two-task advantage for V2 on held-out tasks. These results overturn both the parser explanation and the data explanation of the original results. We list them as a new contribution in Sect.~1 and discuss them in Sect.~6.}
 
-\comment{R4.minor1 / Req.~5}{Table 5 lists tools per task but not per turn [\ldots] please show the calls in each turn.}
-\where{Table~8 (calls per turn).}
-\evidence{Turn counts include the final-answer turn. The ``three calls in three turns'' passes (Base multi\_wordcount\_calc, Base chain\_weather\_then\_calc, V2 multi\_wordcount\_calc) answered in turn 3, so their three calls fall in two turns; no conflict with the one-action-per-turn rule. V1 multi\_three\_tools exhausted the budget, which forces one call per turn. Of 69 historical traces, 66 have a unique turn split and 3 have two consistent splits (marked). New runs log turns explicitly.}
-\response
+\comment{R4.minor1 / Required 5}{Table 5 lists tools per task but not per turn, so the step-budget explanation is inferred [\ldots] Since full traces exist, please show the calls in each turn.}
+\response{Table~8 now shows the tool calls of each turn. In the client, the turn count includes the final-answer turn. The passing traces with three calls and three turns (for example Base on \texttt{multi\_wordcount\_calc}) answered in the third turn, so their three calls fall into two turns; this is consistent with the rule that each turn emits either calls or an answer. For V1 on \texttt{multi\_three\_tools}, the budget was exhausted without an answer, so each of the three turns must have contained a call, which forces one call per turn. The historical traces store calls as one list, so their turn split is deduced from these rules; 66 of the 69 traces admit exactly one split, and the remaining three are marked. The new runs log every turn explicitly.}
+\changes{Sect.~3.1, Sect.~5 (introduction and ``Step-budget exhaustion''), Table~8.}
 
-\comment{R4.minor2 / Req.~4}{V1 and V2 differ in optimizer, gradient checkpointing and probably library versions, and no seeds were set. Please fix seeds and retrain V1 with V2's settings, so that the 11 added trajectories are the only difference.}
-\where{As R1.5.}
-\response
+\comment{R4.minor2 / Required 4}{V1 and V2 differ in optimizer, gradient checkpointing and probably library versions, and no seeds were set. Please fix seeds and retrain V1 with V2's settings, so that the 11 added trajectories are the only difference.}
+\response{Please see our response to R1.5. The remaining differences between the matched arms (15 versus 18 optimiser steps and data order) are stated in Sect.~7.}
 
-\comment{R4.minor3 / Req.~6}{V2's 23/23 comes from training data written against this benchmark's failures [\ldots] A small held-out set of new tasks would show whether V2 generalizes.}
-\where{As R1.4.}
-\response
+\comment{R4.minor3 / Minor 6}{V2's 23/23 comes from training data written against this benchmark's failures [\ldots] A small held-out set of new tasks would show whether V2 generalizes.}
+\response{Please see our response to R1.4.}
 
-\comment{R4.minor4 / Req.~7}{Seven tasks check only that the tools were called, and one checks nothing. Consider adding content predicates where answers can be verified, or reporting results separately for tasks that check answers.}
-\where{Table~5 (``Answer-verified''); Sect.~3.1.}
-\evidence{Separate scoring version legacy23-av1: trace-grounded answer checks for the 7 tool-only tasks; no\_tool\_needed\_2 stays unverifiable. multi\_search\_weather fails av1 in all historical conditions (answer ``Andy Burnham'' while the top search result received was ``Keir Starmer''). Original scorer kept as primary.}
-\response
+\comment{R4.minor4 / Minor 7}{Seven tasks check only that the tools were called, and one checks nothing. Consider adding content predicates where answers can be verified, or reporting results separately for tasks that check answers.}
+\response{With frozen tool outputs, the answers of the seven tool-only tasks become checkable. We added a separate, secondary answer-verified score: the reported temperature must match the frozen observation, and the named person or team must be the one in the search results the model received. The task with no objective predicate is excluded from its denominator. The original scorer remains the primary analysis. The answer-verified score exposes a scoring artifact: in all three historical conditions, \texttt{multi\_search\_weather} passed with an answer naming the wrong UK Prime Minister, although the correct name was in the top search result the model had received. The scores are Base 19/21, V1 15/21 and V2 20/21 historically, and 20/22 for both re-runs.}
+\changes{Sect.~3.1, Table~5 (``Answer-verified'' column), Sect.~5 (``Scoring artifacts'').}
 
-\comment{R4.minor5 / Req.~8}{The two-pass parser's fallback cannot recover nested arguments, so it doesn't fix the failure that motivated it. Please say what malformed outputs it was actually tested against.}
-\where{Table~10; Sect.~3.3.}
-\evidence{The fallback stops at the first closing brace, so it fails on every unclosed call that has an arguments object (stronger than ``nested arguments''); it recovers only argument-free calls. ft\_agent's client re-parse recovers the unclosed single call under both parsers. An unclosed call followed by a closed one is recovered by neither parser nor the client: this is exactly the output that made V2\_rerun fail multi\_search\_weather.}
-\response
+\comment{R4.minor5 / Minor 8}{The two-pass parser's fallback cannot recover nested arguments, so it doesn't fix the failure that motivated it. Please say what malformed outputs it was actually tested against.}
+\response{Table~3 now lists ten output types tested against the parser functions extracted verbatim from the historical server files, with and without the client re-parse. The limitation is broader than nested arguments. The fallback stops at the first closing brace, and every tool call nests an arguments object, so the fallback fails on every unclosed call that has arguments and recovers only argument-free calls. In the re-run, V2 produced exactly such an output on \texttt{multi\_search\_weather} (an unclosed call, repeated opening tags, then a closed call), and neither parser nor the client recovered it. We report this as a new failure category in Sect.~5.}
+\changes{Sect.~3.3, Table~3, Sect.~5 (``Malformed tool call'').}
 
 \comment{R4.minor6}{The paper suits an intelligent-computing venue, but the link to the conference's network-technology scope is thin. A sentence on relevance would help.}
-\where{Sect.~1.}
-\response
+\response{We added this to the Introduction. The agent's tools are remote web services reached over HTTP, and MCP connects the agent to them as a client--server protocol. Live network services change between runs, so the reproducibility of networked dependencies directly affects agent evaluation. The paper's frozen-fixture method, HTTP-level record and replay, is a network-level technique for controlling this (Sect.~6, practical check~3).}
+
+\bigskip
+We thank the reviewers again. We believe the revised manuscript addresses every comment and that its conclusions now rest on controlled evidence.
 
 \end{document}

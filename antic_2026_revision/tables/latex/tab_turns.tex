@@ -6,17 +6,17 @@
 \centering
 \setlength{\tabcolsep}{2pt}
 \scriptsize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{1.80cm}>{\raggedright\arraybackslash}p{1.80cm}>{\raggedright\arraybackslash}p{1.80cm}>{\raggedright\arraybackslash}p{1.80cm}>{\raggedright\arraybackslash}p{1.80cm}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.25cm}>{\raggedright\arraybackslash}p{2.25cm}>{\raggedright\arraybackslash}p{2.25cm}>{\raggedright\arraybackslash}p{2.25cm}@{}}
 \toprule
-Task & Base & V1 & V2 & Base\_rerun & V2\_rerun \\
+Task & Base & V1 & V2 & V2\_rerun \\
 \midrule
-\texttt{multi\_\allowbreak{}wordcount\_\allowbreak{}calc} & T1:wc; \allowbreak T2:calc+\allowbreak{}wc$^{*}$; \allowbreak T3:ans & T1:wc; \allowbreak T2:ans $\times$ & T1:wc; \allowbreak T2:calc+\allowbreak{}calc$^{*}$; \allowbreak T3:ans & T1:wc+\allowbreak{}calc; \allowbreak T2:wc; \allowbreak T3:ans & T1:wc+\allowbreak{}calc; \allowbreak T2:calc; \allowbreak T3:ans \\
-\texttt{multi\_\allowbreak{}search\_\allowbreak{}weather} & T1:srch+\allowbreak{}wx; \allowbreak T2:ans & T1:srch+\allowbreak{}wx; \allowbreak T2:ans & T1:srch+\allowbreak{}wx; \allowbreak T2:ans & T1:srch+\allowbreak{}wx; \allowbreak T2:ans & T1:ans $\times$ \\
-\texttt{multi\_\allowbreak{}three\_\allowbreak{}tools} & T1:wx+\allowbreak{}calc+\allowbreak{}srch; \allowbreak T2:ans & T1:wx; \allowbreak T2:calc; \allowbreak T3:srch; \allowbreak budget $\times$ & T1:wx+\allowbreak{}calc+\allowbreak{}srch; \allowbreak T2:ans & T1:wx+\allowbreak{}calc+\allowbreak{}srch; \allowbreak T2:ans & T1:wx+\allowbreak{}calc+\allowbreak{}srch; \allowbreak T2:ans \\
-\texttt{chain\_\allowbreak{}weather\_\allowbreak{}then\_\allowbreak{}calc} & T1:wx; \allowbreak T2:calc+\allowbreak{}calc$^{*}$; \allowbreak T3:ans & T1:wx; \allowbreak T2:ans $\times$ & T1:wx+\allowbreak{}calc; \allowbreak T2:ans & T1:wx+\allowbreak{}calc; \allowbreak T2:calc; \allowbreak T3:ans & T1:wx+\allowbreak{}calc; \allowbreak T2:ans \\
-\texttt{adversarial\_\allowbreak{}false\_\allowbreak{}premise} & T1:srch; \allowbreak T2:ans & T1:srch; \allowbreak T2:ans $\times$ & T1:srch; \allowbreak T2:ans & T1:srch; \allowbreak T2:ans & T1:srch; \allowbreak T2:ans \\
-\texttt{adversarial\_\allowbreak{}chained\_\allowbreak{}search\_\allowbreak{}calc} & T1:srch+\allowbreak{}calc; \allowbreak T2:ans & T1:srch+\allowbreak{}calc; \allowbreak T2:ans & T1:srch+\allowbreak{}calc; \allowbreak T2:ans & T1:srch+\allowbreak{}calc; \allowbreak T2:ans & T1:srch+\allowbreak{}calc; \allowbreak T2:ans \\
-\texttt{adversarial\_\allowbreak{}division\_\allowbreak{}by\_\allowbreak{}zero} & --; \allowbreak T1:ans $\times$ & --; \allowbreak T1:ans $\times$ & T1:calc; \allowbreak T2:ans & T1:ans $\times$ & T1:calc; \allowbreak T2:ans \\
+\texttt{multi\_\allowbreak{}wordcount\_\allowbreak{}calc} & T1:wc; \allowbreak T2:calc+\allowbreak{}wc$^{*}$; \allowbreak T3:ans & T1:wc; \allowbreak T2:ans $\times$ & T1:wc; \allowbreak T2:calc+\allowbreak{}calc$^{*}$; \allowbreak T3:ans & T1:wc+\allowbreak{}calc; \allowbreak T2:calc; \allowbreak T3:ans \\
+\texttt{multi\_\allowbreak{}search\_\allowbreak{}weather} & T1:srch+\allowbreak{}wx; \allowbreak T2:ans & T1:srch+\allowbreak{}wx; \allowbreak T2:ans & T1:srch+\allowbreak{}wx; \allowbreak T2:ans & T1:ans $\times$ \\
+\texttt{multi\_\allowbreak{}three\_\allowbreak{}tools} & T1:wx+\allowbreak{}calc+\allowbreak{}srch; \allowbreak T2:ans & T1:wx; \allowbreak T2:calc; \allowbreak T3:srch; \allowbreak budget $\times$ & T1:wx+\allowbreak{}calc+\allowbreak{}srch; \allowbreak T2:ans & T1:wx+\allowbreak{}calc+\allowbreak{}srch; \allowbreak T2:ans \\
+\texttt{chain\_\allowbreak{}weather\_\allowbreak{}then\_\allowbreak{}calc} & T1:wx; \allowbreak T2:calc+\allowbreak{}calc$^{*}$; \allowbreak T3:ans & T1:wx; \allowbreak T2:ans $\times$ & T1:wx+\allowbreak{}calc; \allowbreak T2:ans & T1:wx+\allowbreak{}calc; \allowbreak T2:ans \\
+\texttt{adversarial\_\allowbreak{}false\_\allowbreak{}premise} & T1:srch; \allowbreak T2:ans & T1:srch; \allowbreak T2:ans $\times$ & T1:srch; \allowbreak T2:ans & T1:srch; \allowbreak T2:ans \\
+\texttt{adversarial\_\allowbreak{}chained\_\allowbreak{}search\_\allowbreak{}calc} & T1:srch+\allowbreak{}calc; \allowbreak T2:ans & T1:srch+\allowbreak{}calc; \allowbreak T2:ans & T1:srch+\allowbreak{}calc; \allowbreak T2:ans & T1:srch+\allowbreak{}calc; \allowbreak T2:ans \\
+\texttt{adversarial\_\allowbreak{}division\_\allowbreak{}by\_\allowbreak{}zero} & --; \allowbreak T1:ans $\times$ & --; \allowbreak T1:ans $\times$ & T1:calc; \allowbreak T2:ans & T1:calc; \allowbreak T2:ans \\
 \bottomrule
 \end{tabular}
 \end{table}
