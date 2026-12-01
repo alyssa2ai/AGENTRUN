@@ -1,4 +1,4 @@
-# ANTIC 2026 revision package (DRAFT, 2026-12-01)
+# ANTIC 2026 revision package (2026-12-01, final experimental data)
 
 **Build:** `pdflatex main`, then `bibtex main`, then `pdflatex main` twice. Upload this folder's zip to Overleaf and set `main.tex` as the main document.
 
@@ -42,8 +42,8 @@ The conference rule bans AI- or machine-generated content in the manuscript. So 
 | `figures/fig_r1_repeated_counts.pdf` | New figure |
 | `figures/fig3_task_matrix.pdf` | Regenerated with full task names |
 
-## Pending before final
+## Still to do (author)
 
-- **Lane B tail:** the last 3 controlled runs and the D35_seed42 parser-isolation pair. They were not synced when the HPC network dropped. Runs are deterministic, so the numbers are not expected to change. Regenerate the tables once they arrive.
+- **Experiments:** all done. Final data was synced on 2026-12-01 and every table was regenerated from it. The run counts were 40 official runs, 0 invalid, and 0 live fixture captures during official runs.
 - **Page count:** currently 16 pages with red markers. Your new text will add some length, and the target is ≤ 15 (maximum 18). Related Work (about 1 page) and the Introduction are the places the decision e-mail suggests trimming.
 - **Front matter:** confirm the author list, affiliations and e-mails against Meteor, and decide on the AI-use statement.

@@ -112,6 +112,8 @@ def t_paired():
             continue
         for k, v in src["pairs"].items():
             a, b = k.split("->")
+            if label == "Parser isolation":  # same adapter (D35_seed42); only the server parser differs
+                a, b = "single-pass", "two-pass (D35_seed42)"
             body.append(f"{label} & {a.replace('_', '\\_')} $\\rightarrow$ {b.replace('_', '\\_')} & "
                         f"+{len(v['majority_gained'])}/$-${len(v['majority_lost'])} & {pfmt(v['mcnemar_exact_p_majority'])} \\\\")
     body += ["\\bottomrule", "\\end{tabular}", "\\end{table}", ""]

@@ -1,14 +1,16 @@
 {
-  "exp": "E:\\agentrun\\antic_2026_revision\\hpc_results\\sync_1009\\experiments\\controlled_matrix",
+  "exp": "E:\\agentrun\\antic_2026_revision\\hpc_results\\final\\experiments\\controlled_matrix",
   "invalid_attempts_excluded": [],
   "conditions": {
     "D35_seed1": {
-      "runs": 2,
+      "runs": 3,
       "run_ids": [
         "r1",
-        "r2"
+        "r2",
+        "r3"
       ],
       "pass_counts": [
+        22,
         22,
         22
       ],
@@ -26,21 +28,24 @@
       ],
       "answer_verified_av1_per_run": [
         "20/22",
+        "20/22",
         "20/22"
       ],
       "raw_output_identity": {
-        "positions_compared": 16,
-        "identical_across_runs": 16,
+        "positions_compared": 46,
+        "identical_across_runs": 46,
         "runs": 3
       }
     },
     "D35_seed2": {
-      "runs": 2,
+      "runs": 3,
       "run_ids": [
         "r1",
-        "r2"
+        "r2",
+        "r3"
       ],
       "pass_counts": [
+        22,
         22,
         22
       ],
@@ -57,13 +62,14 @@
         0.9923
       ],
       "answer_verified_av1_per_run": [
+        "20/22",
         "20/22",
         "20/22"
       ],
       "raw_output_identity": {
         "positions_compared": 47,
         "identical_across_runs": 47,
-        "runs": 2
+        "runs": 3
       }
     },
     "D35_seed42": {
@@ -102,12 +108,14 @@
       }
     },
     "D46_seed1": {
-      "runs": 2,
+      "runs": 3,
       "run_ids": [
         "r1",
-        "r2"
+        "r2",
+        "r3"
       ],
       "pass_counts": [
+        22,
         22,
         22
       ],
@@ -125,21 +133,24 @@
       ],
       "answer_verified_av1_per_run": [
         "20/22",
+        "20/22",
         "20/22"
       ],
       "raw_output_identity": {
         "positions_compared": 51,
         "identical_across_runs": 51,
-        "runs": 2
+        "runs": 3
       }
     },
     "D46_seed2": {
-      "runs": 2,
+      "runs": 3,
       "run_ids": [
         "r1",
-        "r2"
+        "r2",
+        "r3"
       ],
       "pass_counts": [
+        21,
         21,
         21
       ],
@@ -157,12 +168,13 @@
       ],
       "answer_verified_av1_per_run": [
         "19/22",
+        "19/22",
         "19/22"
       ],
       "raw_output_identity": {
         "positions_compared": 51,
         "identical_across_runs": 51,
-        "runs": 2
+        "runs": 3
       }
     },
     "D46_seed42": {
