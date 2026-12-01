@@ -1,0 +1,228 @@
+{
+  "n_tasks": 23,
+  "conditions": {
+    "Base": {
+      "passed": 22,
+      "wilson95": [
+        0.7901,
+        0.9923
+      ]
+    },
+    "V1": {
+      "passed": 18,
+      "wilson95": [
+        0.581,
+        0.9034
+      ]
+    },
+    "E4": {
+      "passed": 18,
+      "wilson95": [
+        0.581,
+        0.9034
+      ]
+    },
+    "V2": {
+      "passed": 23,
+      "wilson95": [
+        0.8569,
+        1.0
+      ]
+    }
+  },
+  "mcnemar": {
+    "Base->V1": {
+      "gained": 0,
+      "lost": 4,
+      "p": 0.125
+    },
+    "V1->E4": {
+      "gained": 2,
+      "lost": 2,
+      "p": 1.0
+    },
+    "E4->V2": {
+      "gained": 5,
+      "lost": 0,
+      "p": 0.0625
+    },
+    "V1->V2": {
+      "gained": 5,
+      "lost": 0,
+      "p": 0.0625
+    },
+    "Base->V2": {
+      "gained": 1,
+      "lost": 0,
+      "p": 1.0
+    },
+    "Base->E4": {
+      "gained": 0,
+      "lost": 4,
+      "p": 0.125
+    }
+  },
+  "discriminating_tasks": [
+    "multi_wordcount_calc",
+    "multi_search_weather",
+    "multi_three_tools",
+    "chain_weather_then_calc",
+    "adversarial_false_premise",
+    "adversarial_chained_search_calc",
+    "adversarial_division_by_zero"
+  ],
+  "always_pass": [
+    "calc_basic_1",
+    "calc_basic_2",
+    "calc_order_of_ops",
+    "wordcount_basic",
+    "weather_basic_1",
+    "weather_basic_2",
+    "search_basic_1",
+    "search_basic_2",
+    "multi_weather_calc",
+    "time_sensitive_1",
+    "no_tool_needed_1",
+    "no_tool_needed_2",
+    "adversarial_negative_multiply",
+    "adversarial_decimal_division",
+    "adversarial_percentage",
+    "adversarial_ambiguous_city"
+  ],
+  "tool_census": {
+    "calculator": {
+      "required_by": [
+        "calc_basic_1",
+        "calc_basic_2",
+        "calc_order_of_ops",
+        "multi_weather_calc",
+        "multi_wordcount_calc",
+        "multi_three_tools",
+        "chain_weather_then_calc",
+        "adversarial_negative_multiply",
+        "adversarial_decimal_division",
+        "adversarial_percentage",
+        "adversarial_chained_search_calc",
+        "adversarial_division_by_zero"
+      ],
+      "n_required": 12,
+      "called_in_any_traced_condition": [
+        "adversarial_chained_search_calc",
+        "adversarial_decimal_division",
+        "adversarial_division_by_zero",
+        "adversarial_negative_multiply",
+        "adversarial_percentage",
+        "calc_basic_1",
+        "calc_basic_2",
+        "calc_order_of_ops",
+        "chain_weather_then_calc",
+        "multi_three_tools",
+        "multi_weather_calc",
+        "multi_wordcount_calc"
+      ]
+    },
+    "word_count": {
+      "required_by": [
+        "wordcount_basic",
+        "multi_wordcount_calc"
+      ],
+      "n_required": 2,
+      "called_in_any_traced_condition": [
+        "multi_wordcount_calc",
+        "wordcount_basic"
+      ]
+    },
+    "web_search": {
+      "required_by": [
+        "search_basic_1",
+        "search_basic_2",
+        "multi_search_weather",
+        "multi_three_tools",
+        "time_sensitive_1",
+        "adversarial_false_premise",
+        "adversarial_chained_search_calc"
+      ],
+      "n_required": 7,
+      "called_in_any_traced_condition": [
+        "adversarial_chained_search_calc",
+        "adversarial_false_premise",
+        "multi_search_weather",
+        "multi_three_tools",
+        "search_basic_1",
+        "search_basic_2",
+        "time_sensitive_1"
+      ]
+    },
+    "get_weather": {
+      "required_by": [
+        "weather_basic_1",
+        "weather_basic_2",
+        "multi_weather_calc",
+        "multi_search_weather",
+        "multi_three_tools",
+        "chain_weather_then_calc",
+        "adversarial_ambiguous_city"
+      ],
+      "n_required": 7,
+      "called_in_any_traced_condition": [
+        "adversarial_ambiguous_city",
+        "chain_weather_then_calc",
+        "multi_search_weather",
+        "multi_three_tools",
+        "multi_weather_calc",
+        "weather_basic_1",
+        "weather_basic_2"
+      ]
+    }
+  },
+  "e4_flips": {
+    "multi_search_weather": {
+      "V1": true,
+      "E4": false,
+      "required_tools": [
+        "get_weather",
+        "web_search"
+      ]
+    },
+    "multi_three_tools": {
+      "V1": false,
+      "E4": true,
+      "required_tools": [
+        "calculator",
+        "get_weather",
+        "web_search"
+      ]
+    },
+    "adversarial_false_premise": {
+      "V1": false,
+      "E4": true,
+      "required_tools": [
+        "web_search"
+      ]
+    },
+    "adversarial_chained_search_calc": {
+      "V1": true,
+      "E4": false,
+      "required_tools": [
+        "calculator",
+        "web_search"
+      ]
+    }
+  },
+  "e4_flip_search_overlap": {
+    "flips": 4,
+    "flips_requiring_web_search": 4,
+    "tasks_requiring_web_search": 7,
+    "hypergeom_P_all_flips_in_search_set_if_random": 0.003952569169960474
+  },
+  "predicate_strength": {
+    "content": 15,
+    "tools_only": 7,
+    "no_check": 1
+  },
+  "per_turn_status_counts": {
+    "UNIQUE": 66,
+    "AMBIGUOUS": 3,
+    "INCONSISTENT": 0
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "n_tasks": 24,
+  "n_reference_prompts": 69,
+  "exact_matches": [],
+  "template_matches": [],
+  "tfidf_flagged": [],
+  "tfidf_max_overall": 0.4049,
+  "embedding_check": "PENDING (no local model)",
+  "embed_flagged": null,
+  "per_task": [
+    {
+      "task_id": "h_calc_avg_speed",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.1655,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "Search for the average human body temperature in Celsius, then convert to Fahrenheit."
+      ]
+    },
+    {
+      "task_id": "h_calc_power",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.161,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "What is 55% of 200?"
+      ]
+    },
+    {
+      "task_id": "h_calc_nested",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.3207,
+      "tfidf_nearest": [
+        "train_fi_11",
+        "Compute 0 divided by 0."
+      ]
+    },
+    {
+      "task_id": "h_calc_shared_cost",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2431,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "If I have 240 rupees and spend 85, how much is left?"
+      ]
+    },
+    {
+      "task_id": "h_calc_weeks",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.167,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "Search for the boiling point of water in Celsius, then convert it to Fahrenheit using the calculator."
+      ]
+    },
+    {
+      "task_id": "h_calc_negative_decimal",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.0707,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "How many words are in the sentence 'I love building AI agents from scratch'?"
+      ]
+    },
+    {
+      "task_id": "h_wc_phrase",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.1342,
+      "tfidf_nearest": [
+        "legacy_bench_23",
+        "How many words are in this sentence: 'the quick brown fox jumps over the lazy dog'?"
+      ]
+    },
+    {
+      "task_id": "h_wc_then_subtract",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.1701,
+      "tfidf_nearest": [
+        "legacy_bench_23",
+        "Count the words in 'artificial intelligence is transforming the world today' then multiply that count by 100."
+      ]
+    },
+    {
+      "task_id": "h_wx_nairobi",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.3368,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "What's the temperature in New York City?"
+      ]
+    },
+    {
+      "task_id": "h_wx_compare",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2061,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "Is it hot in Dubai right now?"
+      ]
+    },
+    {
+      "task_id": "h_wx_difference",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.3879,
+      "tfidf_nearest": [
+        "train_fi_11",
+        "Check the current weather in Buenos Aires and use the calculator to convert the Celsius temperature to Fahrenheit."
+      ]
+    },
+    {
+      "task_id": "h_search_eiffel",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.3309,
+      "tfidf_nearest": [
+        "legacy_bench_23",
+        "Search for what year the first iPhone was released, then use the calculator to work out how many years ago that was from the year 2026."
+      ]
+    },
+    {
+      "task_id": "h_search_author",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2119,
+      "tfidf_nearest": [
+        "legacy_bench_23",
+        "Search for what year the first iPhone was released, then use the calculator to work out how many years ago that was from the year 2026."
+      ]
+    },
+    {
+      "task_id": "h_search_kilimanjaro",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2517,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "Search the web for the tallest mountain in the world."
+      ]
+    },
+    {
+      "task_id": "h_search_bones_half",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2197,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "Search for the average human body temperature in Celsius, then convert to Fahrenheit."
+      ]
+    },
+    {
+      "task_id": "h_multi_wc_weather",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2954,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "Tell me the weather in Cairo and also search for the currency used in Egypt."
+      ]
+    },
+    {
+      "task_id": "h_multi_calc_search",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2145,
+      "tfidf_nearest": [
+        "train_fi_11",
+        "What's the weather in Lisbon, calculate 89 times 47, and search the web for what language they speak in Portugal."
+      ]
+    },
+    {
+      "task_id": "h_multi_search_weather_reason",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.4049,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "Search for the boiling point of water in Celsius, then convert it to Fahrenheit using the calculator."
+      ]
+    },
+    {
+      "task_id": "h_notool_antonym",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.1314,
+      "tfidf_nearest": [
+        "legacy_bench_23",
+        "In one sentence, what does the word 'agentic' mean in AI?"
+      ]
+    },
+    {
+      "task_id": "h_notool_translate",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.0909,
+      "tfidf_nearest": [
+        "legacy_bench_23",
+        "Count the words in 'artificial intelligence is transforming the world today' then multiply that count by 100."
+      ]
+    },
+    {
+      "task_id": "h_notool_spider",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.1439,
+      "tfidf_nearest": [
+        "legacy_bench_23",
+        "Who won the most recent IPL season? Make sure your answer is current."
+      ]
+    },
+    {
+      "task_id": "h_adv_mars_landing",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2183,
+      "tfidf_nearest": [
+        "legacy_bench_23",
+        "Search the web for the current CEO of OpenAI."
+      ]
+    },
+    {
+      "task_id": "h_adv_sqrt_tool_limit",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2111,
+      "tfidf_nearest": [
+        "train_v1_35",
+        "Search for the boiling point of water in Celsius, then convert it to Fahrenheit using the calculator."
+      ]
+    },
+    {
+      "task_id": "h_adv_wrong_claim",
+      "exact_match": null,
+      "template_matches": [],
+      "tfidf_max": 0.2628,
+      "tfidf_nearest": [
+        "train_fi_11",
+        "Check the current weather in Buenos Aires and use the calculator to convert the Celsius temperature to Fahrenheit."
+      ]
+    }
+  ]
+}

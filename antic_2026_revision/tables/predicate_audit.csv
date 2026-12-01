@@ -1,0 +1,24 @@
+task_id,category,required_tools,answer_contains,answer_contains_any,numeric_check,expect_tool_error,strength
+calc_basic_1,math,calculator,,,"(6016, 0.5)",False,content
+calc_basic_2,math,calculator,,,"(75, 0.5)",False,content
+calc_order_of_ops,math,calculator,,,"(50, 0.5)",False,content
+wordcount_basic,text,word_count,,,"(9, 0.5)",False,content
+weather_basic_1,weather,get_weather,,,,False,tools_only
+weather_basic_2,weather,get_weather,,,,False,tools_only
+search_basic_1,search,web_search,,,,False,tools_only
+search_basic_2,search,web_search,canberra,,,False,content
+multi_weather_calc,multi_tool,calculator;get_weather,,,"(540, 0.5)",False,content
+multi_wordcount_calc,multi_tool,calculator;word_count,,,"(700, 0.5)",False,content
+multi_search_weather,multi_tool,get_weather;web_search,,,,False,tools_only
+multi_three_tools,multi_tool,calculator;get_weather;web_search,,,"(305989, 0.5)",False,content
+chain_weather_then_calc,chained_reasoning,calculator;get_weather,,,,False,tools_only
+time_sensitive_1,time_sensitive,web_search,,,,False,tools_only
+no_tool_needed_1,no_tool_expected,,au,,,False,content
+no_tool_needed_2,no_tool_expected,,,,,False,no_check
+adversarial_negative_multiply,adversarial_math,calculator,,,"(-612, 0.5)",False,content
+adversarial_decimal_division,adversarial_math,calculator,,,"(2.125, 0.01)",False,content
+adversarial_percentage,adversarial_math,calculator,,,"(51, 0.5)",False,content
+adversarial_false_premise,adversarial_reasoning,web_search,,fictional;doesn't exist;does not exist;not a real country;not real;marvel,,False,content
+adversarial_chained_search_calc,adversarial_reasoning,calculator;web_search,,,"(19, 1)",False,content
+adversarial_division_by_zero,adversarial_error_handling,calculator,,undefined;cannot divide;not defined;infinite;error;division by zero,,True,content
+adversarial_ambiguous_city,adversarial_ambiguity,get_weather,,,,False,tools_only

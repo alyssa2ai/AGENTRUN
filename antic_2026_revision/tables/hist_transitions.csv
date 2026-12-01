@@ -1,0 +1,7 @@
+from,to,gained,lost,mcnemar_exact_p,gained_tasks,lost_tasks
+Base,V1,0,4,0.125,,multi_wordcount_calc;multi_three_tools;chain_weather_then_calc;adversarial_false_premise
+V1,E4,2,2,1.0,multi_three_tools;adversarial_false_premise,multi_search_weather;adversarial_chained_search_calc
+E4,V2,5,0,0.0625,multi_wordcount_calc;multi_search_weather;chain_weather_then_calc;adversarial_chained_search_calc;adversarial_division_by_zero,
+V1,V2,5,0,0.0625,multi_wordcount_calc;multi_three_tools;chain_weather_then_calc;adversarial_false_premise;adversarial_division_by_zero,
+Base,V2,1,0,1.0,adversarial_division_by_zero,
+Base,E4,0,4,0.125,,multi_wordcount_calc;multi_search_weather;chain_weather_then_calc;adversarial_chained_search_calc

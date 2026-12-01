@@ -1,0 +1,6 @@
+[
+ {"name": "Base_rerun",        "adapter": "none",                    "parser": "single_pass_base"},
+ {"name": "V1_rerun",          "adapter": "ADAPTERS/V1_historical",  "parser": "single_pass_v1"},
+ {"name": "E4_client_matched", "adapter": "ADAPTERS/V1_historical",  "parser": "two_pass_e4"},
+ {"name": "V2_rerun",          "adapter": "ADAPTERS/V2_historical",  "parser": "two_pass_v2"}
+]

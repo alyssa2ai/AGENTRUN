@@ -1,0 +1,449 @@
+{
+  "Base": {
+    "rows": [
+      {
+        "task_id": "calc_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "calc_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "calc_order_of_ops",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "wordcount_basic",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "weather_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "weather_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "search_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "search_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "multi_weather_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "multi_wordcount_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "multi_search_weather",
+        "original_pass": true,
+        "answer_check": "FAIL",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "multi_three_tools",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "chain_weather_then_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "time_sensitive_1",
+        "original_pass": true,
+        "answer_check": "UNVERIFIABLE_HISTORICAL",
+        "av1": "UNVERIFIABLE_HISTORICAL"
+      },
+      {
+        "task_id": "no_tool_needed_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "no_tool_needed_2",
+        "original_pass": true,
+        "answer_check": "UNVERIFIABLE",
+        "av1": "UNVERIFIABLE"
+      },
+      {
+        "task_id": "adversarial_negative_multiply",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_decimal_division",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_percentage",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_false_premise",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_chained_search_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_division_by_zero",
+        "original_pass": false,
+        "answer_check": "PASS",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "adversarial_ambiguous_city",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      }
+    ],
+    "original_passed": 22,
+    "av1_passed": 19,
+    "av1_denominator": 21,
+    "unverifiable": [
+      "time_sensitive_1",
+      "no_tool_needed_2"
+    ]
+  },
+  "V1": {
+    "rows": [
+      {
+        "task_id": "calc_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "calc_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "calc_order_of_ops",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "wordcount_basic",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "weather_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "weather_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "search_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "search_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "multi_weather_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "multi_wordcount_calc",
+        "original_pass": false,
+        "answer_check": "PASS",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "multi_search_weather",
+        "original_pass": true,
+        "answer_check": "FAIL",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "multi_three_tools",
+        "original_pass": false,
+        "answer_check": "PASS",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "chain_weather_then_calc",
+        "original_pass": false,
+        "answer_check": "PASS",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "time_sensitive_1",
+        "original_pass": true,
+        "answer_check": "UNVERIFIABLE_HISTORICAL",
+        "av1": "UNVERIFIABLE_HISTORICAL"
+      },
+      {
+        "task_id": "no_tool_needed_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "no_tool_needed_2",
+        "original_pass": true,
+        "answer_check": "UNVERIFIABLE",
+        "av1": "UNVERIFIABLE"
+      },
+      {
+        "task_id": "adversarial_negative_multiply",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_decimal_division",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_percentage",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_false_premise",
+        "original_pass": false,
+        "answer_check": "PASS",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "adversarial_chained_search_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_division_by_zero",
+        "original_pass": false,
+        "answer_check": "PASS",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "adversarial_ambiguous_city",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      }
+    ],
+    "original_passed": 18,
+    "av1_passed": 15,
+    "av1_denominator": 21,
+    "unverifiable": [
+      "time_sensitive_1",
+      "no_tool_needed_2"
+    ]
+  },
+  "V2": {
+    "rows": [
+      {
+        "task_id": "calc_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "calc_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "calc_order_of_ops",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "wordcount_basic",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "weather_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "weather_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "search_basic_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "search_basic_2",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "multi_weather_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "multi_wordcount_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "multi_search_weather",
+        "original_pass": true,
+        "answer_check": "FAIL",
+        "av1": "FAIL"
+      },
+      {
+        "task_id": "multi_three_tools",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "chain_weather_then_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "time_sensitive_1",
+        "original_pass": true,
+        "answer_check": "UNVERIFIABLE_HISTORICAL",
+        "av1": "UNVERIFIABLE_HISTORICAL"
+      },
+      {
+        "task_id": "no_tool_needed_1",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "no_tool_needed_2",
+        "original_pass": true,
+        "answer_check": "UNVERIFIABLE",
+        "av1": "UNVERIFIABLE"
+      },
+      {
+        "task_id": "adversarial_negative_multiply",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_decimal_division",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_percentage",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_false_premise",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_chained_search_calc",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_division_by_zero",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      },
+      {
+        "task_id": "adversarial_ambiguous_city",
+        "original_pass": true,
+        "answer_check": "PASS",
+        "av1": "PASS"
+      }
+    ],
+    "original_passed": 23,
+    "av1_passed": 20,
+    "av1_denominator": 21,
+    "unverifiable": [
+      "time_sensitive_1",
+      "no_tool_needed_2"
+    ]
+  }
+}

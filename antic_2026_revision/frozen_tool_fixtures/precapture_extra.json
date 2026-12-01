@@ -1,0 +1,3 @@
+[{"tool":"get_weather","arg":"Nairobi"},{"tool":"get_weather","arg":"Oslo"},{"tool":"get_weather","arg":"Lima"},
+ {"tool":"get_weather","arg":"Toronto"},{"tool":"get_weather","arg":"Madrid"},{"tool":"get_weather","arg":"Hanoi"},
+ {"tool":"get_weather","arg":"Athens"},{"tool":"get_weather","arg":"Bengaluru"},{"tool":"get_weather","arg":"New Delhi"}]
