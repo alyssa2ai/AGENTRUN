@@ -1,0 +1,273 @@
+{
+  "exp": "E:\\agentrun\\antic_2026_revision\\hpc_results\\sync_1009\\experiments\\controlled_matrix",
+  "invalid_attempts_excluded": [],
+  "conditions": {
+    "D35_seed1": {
+      "runs": 2,
+      "run_ids": [
+        "r1",
+        "r2"
+      ],
+      "pass_counts": [
+        22,
+        22
+      ],
+      "mean": 22.0,
+      "min": 22,
+      "max": 22,
+      "n_tasks": 23,
+      "pass_hat_k_all_runs": 22,
+      "pass_at_k_any_run": 22,
+      "tasks_varying_across_runs": [],
+      "majority_pass": 22,
+      "majority_wilson95": [
+        0.7901,
+        0.9923
+      ],
+      "answer_verified_av1_per_run": [
+        "20/22",
+        "20/22"
+      ],
+      "raw_output_identity": {
+        "positions_compared": 16,
+        "identical_across_runs": 16,
+        "runs": 3
+      }
+    },
+    "D35_seed2": {
+      "runs": 2,
+      "run_ids": [
+        "r1",
+        "r2"
+      ],
+      "pass_counts": [
+        22,
+        22
+      ],
+      "mean": 22.0,
+      "min": 22,
+      "max": 22,
+      "n_tasks": 23,
+      "pass_hat_k_all_runs": 22,
+      "pass_at_k_any_run": 22,
+      "tasks_varying_across_runs": [],
+      "majority_pass": 22,
+      "majority_wilson95": [
+        0.7901,
+        0.9923
+      ],
+      "answer_verified_av1_per_run": [
+        "20/22",
+        "20/22"
+      ],
+      "raw_output_identity": {
+        "positions_compared": 47,
+        "identical_across_runs": 47,
+        "runs": 2
+      }
+    },
+    "D35_seed42": {
+      "runs": 3,
+      "run_ids": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "pass_counts": [
+        22,
+        22,
+        22
+      ],
+      "mean": 22.0,
+      "min": 22,
+      "max": 22,
+      "n_tasks": 23,
+      "pass_hat_k_all_runs": 22,
+      "pass_at_k_any_run": 22,
+      "tasks_varying_across_runs": [],
+      "majority_pass": 22,
+      "majority_wilson95": [
+        0.7901,
+        0.9923
+      ],
+      "answer_verified_av1_per_run": [
+        "20/22",
+        "20/22",
+        "20/22"
+      ],
+      "raw_output_identity": {
+        "positions_compared": 47,
+        "identical_across_runs": 47,
+        "runs": 3
+      }
+    },
+    "D46_seed1": {
+      "runs": 2,
+      "run_ids": [
+        "r1",
+        "r2"
+      ],
+      "pass_counts": [
+        22,
+        22
+      ],
+      "mean": 22.0,
+      "min": 22,
+      "max": 22,
+      "n_tasks": 23,
+      "pass_hat_k_all_runs": 22,
+      "pass_at_k_any_run": 22,
+      "tasks_varying_across_runs": [],
+      "majority_pass": 22,
+      "majority_wilson95": [
+        0.7901,
+        0.9923
+      ],
+      "answer_verified_av1_per_run": [
+        "20/22",
+        "20/22"
+      ],
+      "raw_output_identity": {
+        "positions_compared": 51,
+        "identical_across_runs": 51,
+        "runs": 2
+      }
+    },
+    "D46_seed2": {
+      "runs": 2,
+      "run_ids": [
+        "r1",
+        "r2"
+      ],
+      "pass_counts": [
+        21,
+        21
+      ],
+      "mean": 21.0,
+      "min": 21,
+      "max": 21,
+      "n_tasks": 23,
+      "pass_hat_k_all_runs": 21,
+      "pass_at_k_any_run": 21,
+      "tasks_varying_across_runs": [],
+      "majority_pass": 21,
+      "majority_wilson95": [
+        0.732,
+        0.9758
+      ],
+      "answer_verified_av1_per_run": [
+        "19/22",
+        "19/22"
+      ],
+      "raw_output_identity": {
+        "positions_compared": 51,
+        "identical_across_runs": 51,
+        "runs": 2
+      }
+    },
+    "D46_seed42": {
+      "runs": 3,
+      "run_ids": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "pass_counts": [
+        21,
+        21,
+        21
+      ],
+      "mean": 21.0,
+      "min": 21,
+      "max": 21,
+      "n_tasks": 23,
+      "pass_hat_k_all_runs": 21,
+      "pass_at_k_any_run": 21,
+      "tasks_varying_across_runs": [],
+      "majority_pass": 21,
+      "majority_wilson95": [
+        0.732,
+        0.9758
+      ],
+      "answer_verified_av1_per_run": [
+        "19/22",
+        "19/22",
+        "19/22"
+      ],
+      "raw_output_identity": {
+        "positions_compared": 51,
+        "identical_across_runs": 51,
+        "runs": 3
+      }
+    }
+  },
+  "pairs": {
+    "D35_seed42->D46_seed42": {
+      "majority_gained": [
+        "adversarial_division_by_zero"
+      ],
+      "majority_lost": [
+        "multi_weather_calc",
+        "multi_three_tools"
+      ],
+      "mcnemar_exact_p_majority": 1.0,
+      "ties_in_majority": {
+        "D35_seed42": [],
+        "D46_seed42": []
+      },
+      "rate_higher_in_b": [
+        "adversarial_division_by_zero"
+      ],
+      "rate_lower_in_b": [
+        "multi_weather_calc",
+        "multi_three_tools"
+      ],
+      "sign_test_p_rates": 1.0,
+      "mean_rate_difference_b_minus_a": -0.0435
+    },
+    "D35_seed1->D46_seed1": {
+      "majority_gained": [
+        "adversarial_division_by_zero"
+      ],
+      "majority_lost": [
+        "multi_three_tools"
+      ],
+      "mcnemar_exact_p_majority": 1.0,
+      "ties_in_majority": {
+        "D35_seed1": [],
+        "D46_seed1": []
+      },
+      "rate_higher_in_b": [
+        "adversarial_division_by_zero"
+      ],
+      "rate_lower_in_b": [
+        "multi_three_tools"
+      ],
+      "sign_test_p_rates": 1.0,
+      "mean_rate_difference_b_minus_a": 0.0
+    },
+    "D35_seed2->D46_seed2": {
+      "majority_gained": [
+        "adversarial_division_by_zero"
+      ],
+      "majority_lost": [
+        "multi_weather_calc",
+        "multi_three_tools"
+      ],
+      "mcnemar_exact_p_majority": 1.0,
+      "ties_in_majority": {
+        "D35_seed2": [],
+        "D46_seed2": []
+      },
+      "rate_higher_in_b": [
+        "adversarial_division_by_zero"
+      ],
+      "rate_lower_in_b": [
+        "multi_weather_calc",
+        "multi_three_tools"
+      ],
+      "sign_test_p_rates": 1.0,
+      "mean_rate_difference_b_minus_a": -0.0435
+    }
+  }
+}

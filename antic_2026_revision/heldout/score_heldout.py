@@ -130,7 +130,12 @@ if __name__ == "__main__":
     root = sys.argv[1]
     out = []
     for p in sorted(glob.glob(os.path.join(root, "*", "r*", "results.json"))):
+        if ".attempt_" in p:
+            continue
         s = score_file(p)
+        if not s["valid"]:
+            print(f"EXCLUDED invalid run {s['condition']} {s['run_id']}")
+            continue
         out.append(s)
         print(f"{s['condition']:>20} {s['run_id']}: {s['passed']}/{s['n']} valid={s['valid']}")
     json.dump(out, open(os.path.join(root, "heldout_scores.json"), "w", encoding="utf-8"), indent=2)

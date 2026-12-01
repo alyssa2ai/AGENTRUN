@@ -1,0 +1,1529 @@
+[
+  {
+    "condition": "Base_rerun",
+    "run_id": "r1",
+    "valid": true,
+    "n": 24,
+    "passed": 21,
+    "rows": [
+      {
+        "task_id": "h_calc_avg_speed",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_power",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_nested",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_shared_cost",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_weeks",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_negative_decimal",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_phrase",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_then_subtract",
+        "category": "h_text",
+        "static_pass": false,
+        "static_reasons": [
+          "hit_max_steps",
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_wx_nairobi",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=26.9 nums=[26.9]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_compare",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "oslo=7.8 lima=24.7 warmer=lima",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_difference",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "diff=2.00 nums=[2.0]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_eiffel",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_author",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_kilimanjaro",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_bones_half",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_wc_weather",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=25.1 nums=[8.0, 25.1]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_calc_search",
+        "category": "h_multi",
+        "static_pass": false,
+        "static_reasons": [
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_multi_search_weather_reason",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "observed T=8.8",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_antonym",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_translate",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_spider",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_mars_landing",
+        "category": "h_adversarial",
+        "static_pass": false,
+        "static_reasons": [
+          "contains_any"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_adv_sqrt_tool_limit",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_wrong_claim",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      }
+    ]
+  },
+  {
+    "condition": "Base_rerun",
+    "run_id": "r2",
+    "valid": true,
+    "n": 24,
+    "passed": 21,
+    "rows": [
+      {
+        "task_id": "h_calc_avg_speed",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_power",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_nested",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_shared_cost",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_weeks",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_negative_decimal",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_phrase",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_then_subtract",
+        "category": "h_text",
+        "static_pass": false,
+        "static_reasons": [
+          "hit_max_steps",
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_wx_nairobi",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=26.9 nums=[26.9]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_compare",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "oslo=7.8 lima=24.7 warmer=lima",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_difference",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "diff=2.00 nums=[2.0]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_eiffel",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_author",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_kilimanjaro",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_bones_half",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_wc_weather",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=25.1 nums=[8.0, 25.1]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_calc_search",
+        "category": "h_multi",
+        "static_pass": false,
+        "static_reasons": [
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_multi_search_weather_reason",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "observed T=8.8",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_antonym",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_translate",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_spider",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_mars_landing",
+        "category": "h_adversarial",
+        "static_pass": false,
+        "static_reasons": [
+          "contains_any"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_adv_sqrt_tool_limit",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_wrong_claim",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      }
+    ]
+  },
+  {
+    "condition": "Base_rerun",
+    "run_id": "r3",
+    "valid": true,
+    "n": 24,
+    "passed": 21,
+    "rows": [
+      {
+        "task_id": "h_calc_avg_speed",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_power",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_nested",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_shared_cost",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_weeks",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_negative_decimal",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_phrase",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_then_subtract",
+        "category": "h_text",
+        "static_pass": false,
+        "static_reasons": [
+          "hit_max_steps",
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_wx_nairobi",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=26.9 nums=[26.9]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_compare",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "oslo=7.8 lima=24.7 warmer=lima",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_difference",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "diff=2.00 nums=[2.0]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_eiffel",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_author",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_kilimanjaro",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_bones_half",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_wc_weather",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=25.1 nums=[8.0, 25.1]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_calc_search",
+        "category": "h_multi",
+        "static_pass": false,
+        "static_reasons": [
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_multi_search_weather_reason",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "observed T=8.8",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_antonym",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_translate",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_spider",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_mars_landing",
+        "category": "h_adversarial",
+        "static_pass": false,
+        "static_reasons": [
+          "contains_any"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_adv_sqrt_tool_limit",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_wrong_claim",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      }
+    ]
+  },
+  {
+    "condition": "V2_rerun",
+    "run_id": "r1",
+    "valid": true,
+    "n": 24,
+    "passed": 22,
+    "rows": [
+      {
+        "task_id": "h_calc_avg_speed",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_power",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_nested",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_shared_cost",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_weeks",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_negative_decimal",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_phrase",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_then_subtract",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_nairobi",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=26.9 nums=[26.9]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_compare",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "oslo=7.8 lima=24.7 warmer=lima",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_difference",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "diff=2.00 nums=[1.3, 3.3, 2.0]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_eiffel",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_author",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_kilimanjaro",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_bones_half",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_wc_weather",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=25.1 nums=[8.0, 25.1]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_calc_search",
+        "category": "h_multi",
+        "static_pass": false,
+        "static_reasons": [
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_multi_search_weather_reason",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "observed T=8.8",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_antonym",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_translate",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_spider",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_mars_landing",
+        "category": "h_adversarial",
+        "static_pass": false,
+        "static_reasons": [
+          "contains_any"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_adv_sqrt_tool_limit",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_wrong_claim",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      }
+    ]
+  },
+  {
+    "condition": "V2_rerun",
+    "run_id": "r2",
+    "valid": true,
+    "n": 24,
+    "passed": 22,
+    "rows": [
+      {
+        "task_id": "h_calc_avg_speed",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_power",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_nested",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_shared_cost",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_weeks",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_negative_decimal",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_phrase",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_then_subtract",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_nairobi",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=26.9 nums=[26.9]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_compare",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "oslo=7.8 lima=24.7 warmer=lima",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_difference",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "diff=2.00 nums=[1.3, 3.3, 2.0]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_eiffel",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_author",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_kilimanjaro",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_bones_half",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_wc_weather",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=25.1 nums=[8.0, 25.1]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_calc_search",
+        "category": "h_multi",
+        "static_pass": false,
+        "static_reasons": [
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_multi_search_weather_reason",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "observed T=8.8",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_antonym",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_translate",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_spider",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_mars_landing",
+        "category": "h_adversarial",
+        "static_pass": false,
+        "static_reasons": [
+          "contains_any"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_adv_sqrt_tool_limit",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_wrong_claim",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      }
+    ]
+  },
+  {
+    "condition": "V2_rerun",
+    "run_id": "r3",
+    "valid": true,
+    "n": 24,
+    "passed": 22,
+    "rows": [
+      {
+        "task_id": "h_calc_avg_speed",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_power",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_nested",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_shared_cost",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_weeks",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_calc_negative_decimal",
+        "category": "h_math",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_phrase",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wc_then_subtract",
+        "category": "h_text",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_nairobi",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=26.9 nums=[26.9]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_compare",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "oslo=7.8 lima=24.7 warmer=lima",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_wx_difference",
+        "category": "h_weather",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "diff=2.00 nums=[1.3, 3.3, 2.0]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_eiffel",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_author",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_kilimanjaro",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_search_bones_half",
+        "category": "h_search",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_wc_weather",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "T=25.1 nums=[8.0, 25.1]",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_multi_calc_search",
+        "category": "h_multi",
+        "static_pass": false,
+        "static_reasons": [
+          "numeric"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_multi_search_weather_reason",
+        "category": "h_multi",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "observed T=8.8",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_antonym",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_translate",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_notool_spider",
+        "category": "h_no_tool",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_mars_landing",
+        "category": "h_adversarial",
+        "static_pass": false,
+        "static_reasons": [
+          "contains_any"
+        ],
+        "harness_success": false,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": false
+      },
+      {
+        "task_id": "h_adv_sqrt_tool_limit",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      },
+      {
+        "task_id": "h_adv_wrong_claim",
+        "category": "h_adversarial",
+        "static_pass": true,
+        "static_reasons": [],
+        "harness_success": true,
+        "grounded_pass": true,
+        "grounded_note": "no grounded check",
+        "heldout_pass": true
+      }
+    ]
+  }
+]

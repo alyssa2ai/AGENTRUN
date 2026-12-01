@@ -43,6 +43,8 @@ def load(exp):
     runs = defaultdict(dict)
     invalid = []
     for p in sorted(glob.glob(os.path.join(exp, "*", "r*", "results.json"))):
+        if ".attempt_" in p:  # quarantined / superseded attempts are never analysed
+            continue
         d = json.load(open(p, encoding="utf-8"))
         if not d.get("valid"):
             invalid.append(p)

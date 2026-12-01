@@ -1,0 +1,111 @@
+{
+  "exp": "E:\\agentrun\\antic_2026_revision\\hpc_results\\sync_1009\\experiments\\legacy_matrix",
+  "invalid_attempts_excluded": [],
+  "conditions": {
+    "Base_rerun": {
+      "runs": 5,
+      "run_ids": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "pass_counts": [
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "mean": 22.0,
+      "min": 22,
+      "max": 22,
+      "n_tasks": 23,
+      "pass_hat_k_all_runs": 22,
+      "pass_at_k_any_run": 22,
+      "tasks_varying_across_runs": [],
+      "majority_pass": 22,
+      "majority_wilson95": [
+        0.7901,
+        0.9923
+      ],
+      "answer_verified_av1_per_run": [
+        "20/22",
+        "20/22",
+        "20/22",
+        "20/22",
+        "20/22"
+      ],
+      "raw_output_identity": {
+        "positions_compared": 45,
+        "identical_across_runs": 45,
+        "runs": 5
+      }
+    },
+    "V2_rerun": {
+      "runs": 5,
+      "run_ids": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "pass_counts": [
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "mean": 22.0,
+      "min": 22,
+      "max": 22,
+      "n_tasks": 23,
+      "pass_hat_k_all_runs": 22,
+      "pass_at_k_any_run": 22,
+      "tasks_varying_across_runs": [],
+      "majority_pass": 22,
+      "majority_wilson95": [
+        0.7901,
+        0.9923
+      ],
+      "answer_verified_av1_per_run": [
+        "20/22",
+        "20/22",
+        "20/22",
+        "20/22",
+        "20/22"
+      ],
+      "raw_output_identity": {
+        "positions_compared": 44,
+        "identical_across_runs": 44,
+        "runs": 5
+      }
+    }
+  },
+  "pairs": {
+    "Base_rerun->V2_rerun": {
+      "majority_gained": [
+        "adversarial_division_by_zero"
+      ],
+      "majority_lost": [
+        "multi_search_weather"
+      ],
+      "mcnemar_exact_p_majority": 1.0,
+      "ties_in_majority": {
+        "Base_rerun": [],
+        "V2_rerun": []
+      },
+      "rate_higher_in_b": [
+        "adversarial_division_by_zero"
+      ],
+      "rate_lower_in_b": [
+        "multi_search_weather"
+      ],
+      "sign_test_p_rates": 1.0,
+      "mean_rate_difference_b_minus_a": 0.0
+    }
+  }
+}
