@@ -1,0 +1,4 @@
+[
+ {"name": "V1_rerun",          "adapter": "/home/gpuuser12/AGENTRUN_HPC/antic_2026_revision_20261201/ADAPTERS/V1_historical", "parser": "single_pass_v1"},
+ {"name": "E4_client_matched", "adapter": "/home/gpuuser12/AGENTRUN_HPC/antic_2026_revision_20261201/ADAPTERS/V1_historical", "parser": "two_pass_e4"}
+]

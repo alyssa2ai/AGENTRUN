@@ -1,0 +1,19 @@
+/home/gpuuser12/AGENTRUN_HPC/20261111/environment/venv/lib/python3.12/site-packages/torch/cuda/__init__.py:1264: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]
+torch 2.15.0
+transformers 5.22.2
+peft 0.21.2
+bitsandbytes 0.50.2
+accelerate 1.15.0
+fastapi 0.165.0
+uvicorn 0.55.0
+mcp 1.9.4
+pydantic 2.11.7
+pydantic-settings 2.16.3
+httpx 0.29.0
+python-dotenv 1.2.4
+requests 2.34.2
+google-genai 2.8.0
+numpy 2.5.4
+imports ok; torch cuda build 13.2

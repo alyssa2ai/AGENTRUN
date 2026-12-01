@@ -86,3 +86,6 @@ The original scorer stays the primary historical analysis.
 ## 8. Deviation log
 
 (empty at registration)
+
+- **2026-12-01 ~10:00 UTC, before any GPU run (fixture mode).** The protocol said strict replay, with a miss invalidating the run. That required a capture loop on a machine holding the Tavily key, which cannot run unattended. Changed to **record-on-first-use**: the first time a request is seen, it is fetched live once (compute node, under a file lock across all processes) and frozen. Every later identical request, in any condition or run, replays that exact response. Each run records `fixture_live_captures_in_this_run` and `fixture_replays_in_this_run`. A run starts with a **capture pass** (one run per condition, kept separately and not part of the official runs), so official runs are expected to be pure replay; any live capture during an official run is reported. Non-200 API responses are never frozen: they are logged as misses and the run is marked invalid.
+- **2026-12-01 (V1 adapter).** The historical V1 7B adapter is not present on the local machine or the HPC. Lanes A and B run without it. `V1_rerun` and `E4_client_matched` run via `hpc/lane_V1.sbatch` once the adapter is supplied. A parser-isolation pair on the matched-recipe `D35_seed42` adapter is added as an extra condition. It is not a substitute for the historical V1.

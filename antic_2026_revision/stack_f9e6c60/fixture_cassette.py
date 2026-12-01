@@ -124,17 +124,48 @@ class CassetteRequests:
         if self.mode == "replay":
             self._log(self.miss_log, {"t": now, "fixture_id": fid, "key": key, "result": "MISS"})
             raise _real_requests.ConnectionError(f"FIXTURE_MISS {fid}")
-        # record mode: go live once, store verbatim
-        fn = _real_requests.post if method.upper() == "POST" else _real_requests.get
-        resp = fn(url, params=params, json=json, timeout=timeout)
+        # record mode: cross-process lock, re-read the cassette (another process may
+        # have recorded this request meanwhile), and only then go live once.
         try:
-            body = resp.json()
-        except Exception:
-            body = {"_non_json_body": resp.text}
+            import fcntl
+        except ImportError:  # Windows (local capture only): single process, no lock needed
+            fcntl = None
+        with open(self.cassette.path + ".lock", "a") as lockf:
+            if fcntl:
+                fcntl.flock(lockf, fcntl.LOCK_EX)
+            try:
+                fresh = Cassette(self.cassette.path)
+                self.cassette.entries.update(fresh.entries)
+                entry = self.cassette.get(fid)
+                if entry is not None:
+                    self._log(self.hit_log, {"t": now, "fixture_id": fid, "key": key, "result": "hit"})
+                    return _FakeResponse(entry["status"], entry["response"])
+                fn = _real_requests.post if method.upper() == "POST" else _real_requests.get
+                try:
+                    resp = fn(url, params=params, json=json, timeout=timeout)
+                except Exception as exc:
+                    self._log(self.miss_log, {"t": now, "fixture_id": fid, "key": key,
+                                              "result": "LIVE_FETCH_FAILED", "error": type(exc).__name__})
+                    raise _real_requests.ConnectionError(f"LIVE_FETCH_FAILED {fid}")
+                if resp.status_code != 200:
+                    # never freeze an API error as a fixture; the run is marked invalid
+                    self._log(self.miss_log, {"t": now, "fixture_id": fid, "key": key,
+                                              "result": "LIVE_HTTP_ERROR", "status": resp.status_code})
+                    raise _real_requests.ConnectionError(f"LIVE_HTTP_{resp.status_code} {fid}")
+                try:
+                    body = resp.json()
+                except Exception:
+                    body = {"_non_json_body": resp.text}
+                return self._store(fid, key, resp.status_code, body, now)
+            finally:
+                if fcntl:
+                    fcntl.flock(lockf, fcntl.LOCK_UN)
+
+    def _store(self, fid, key, status, body, now):
         entry = {
             "fixture_id": fid,
             "key": key,
-            "status": resp.status_code,
+            "status": status,
             "response": body,
             "response_sha256": hashlib.sha256(_canon(body).encode("utf-8")).hexdigest(),
             "captured_at_utc": now,

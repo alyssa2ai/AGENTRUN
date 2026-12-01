@@ -1,0 +1,4 @@
+[
+ {"name": "Base_rerun", "adapter": "none",                      "parser": "single_pass_base"},
+ {"name": "V2_rerun",   "adapter": "/home/gpuuser12/AGENTRUN_HPC/antic_2026_revision_20261201/ADAPTERS/V2_historical", "parser": "two_pass_v2"}
+]

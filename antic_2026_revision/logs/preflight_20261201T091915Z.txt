@@ -1,0 +1,118 @@
+== identity/time
+sitgpumaster
+gpuuser12
+Tue Dec  1 09:19:16 AM UTC 2026
+== slurm
+NODELIST   NODES  PARTITION STATE 
+sit-gpu        1 gpu-nodes* mix   
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+              4439 gpu-nodes ee-drv-h gpuuser1  R 3-02:43:48      1 sit-gpu
+              4440 gpu-nodes ee-drv-p gpuuser1  R 3-02:43:48      1 sit-gpu
+              4411 gpu-nodes ee-drv-s gpuuser1  R 4-23:54:57      1 sit-gpu
+== partition
+PartitionName=gpu-nodes
+   AllowGroups=ALL AllowAccounts=ALL AllowQos=ALL
+   AllocNodes=ALL Default=YES QoS=N/A
+   DefaultTime=NONE DisableRootJobs=NO ExclusiveUser=NO GraceTime=0 Hidden=NO
+   MaxNodes=UNLIMITED MaxTime=UNLIMITED MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMITED MaxCPUsPerSocket=UNLIMITED
+   Nodes=sit-gpu
+   PriorityJobFactor=1 PriorityTier=1 RootOnly=NO ReqResv=NO OverSubscribe=NO
+   OverTimeLimit=NONE PreemptMode=OFF
+   State=UP TotalCPUs=96 TotalNodes=1 SelectTypeParameters=NONE
+   JobDefaults=(null)
+   DefMemPerNode=UNLIMITED MaxMemPerNode=UNLIMITED
+   TRES=cpu=96,mem=515705M,node=1,billing=96
+
+== node sit-gpu
+   CPUAlloc=6 CPUEfctv=96 CPUTot=96 CPULoad=0.21
+   Gres=gpu:2
+   RealMemory=515705 AllocMem=6144 FreeMem=254873 Sockets=2 Boards=1
+   State=MIXED ThreadsPerCore=2 TmpDisk=0 Weight=1 Owner=N/A MCS_label=N/A
+   CfgTRES=cpu=96,mem=515705M,billing=96
+   AllocTRES=cpu=6,mem=6G
+== gpu (nvidia-smi may fail with NVML mismatch; CUDA via torch is checked in the job)
+NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.
+
+== disk
+Filesystem           Size  Used Avail Use% Mounted on
+192.168.192.9:/home  3.5T  3.0T  318G  91% /home
+7.6G	/home/gpuuser12/AGENTRUN_HPC
+== my processes
+    PID     ELAPSED CMD
+ 911729       00:14 /usr/lib/systemd/systemd --user
+ 911730       00:14 (sd-pam)
+ 911778       00:14 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+ 911901       00:09 sshd: gpuuser12@notty
+ 911902       00:08 bash -s
+ 911938       00:00 head -30
+== project
+total 87964
+drwxrwxr-x  8 gpuuser12 gpuuser12     4096 Nov 21 05:03 .
+drwxr-x--- 37 gpuuser12 gpuuser12     4096 Nov 28 06:39 ..
+drwxrwxr-x  7 gpuuser12 gpuuser12     4096 Nov 11 11:15 20261111
+-rw-r--r--  1 gpuuser12 gpuuser12 44900015 Nov 18 10:44 agentrun_research_2.bundle
+-rw-r--r--  1 gpuuser12 gpuuser12 45001964 Nov 18 10:39 agentrun_research.bundle
+drwxrwxr-x  4 gpuuser12 gpuuser12     4096 Nov 16 08:53 backups
+-rw-r--r--  1 gpuuser12 gpuuser12     2980 Nov 18 10:46 COORDINATION.md
+drwxrwxr-x  4 gpuuser12 gpuuser12     4096 Nov 21 04:52 finalize
+drwxrwxr-x  2 gpuuser12 gpuuser12     4096 Nov 20 11:22 phase3_controller
+-rw-rw-r--  1 gpuuser12 gpuuser12     2071 Nov 21 05:03 PHASE3_FINAL_STATUS.md
+drwxrwxr-x 20 gpuuser12 gpuuser12     4096 Nov 20 11:22 phase3_raw
+drwx------  3 gpuuser12 gpuuser12     4096 Nov 16 10:12 sealed
+-rw-r--r--  1 gpuuser12 gpuuser12   129756 Nov 21 04:40 sync_to_hpc.bundle
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+== candidate adapters (V1 = 7B adapter trained on 35 trajectories)
+--- /home/gpuuser12/AGENTRUN_HPC/20261111/source/adapters/repo_root_adapter
+e50e7661023e2546605bf5cfb991db00590a1d9b927df0882c05698c9d47f831  /home/gpuuser12/AGENTRUN_HPC/20261111/source/adapters/repo_root_adapter/adapter_model.safetensors
+"base_model_name_or_path": "Qwen/Qwen2.5-7B-Instruct"
+adapter_config.json adapter_model.safetensors 
+== training data copies
+d25d34e16b43695d902f5c02a7a32a505faa446c1764874f073c080c33e1235f  /home/gpuuser12/AGENTRUN_HPC/finalize/AGENTRUN/training/training_data_augmented.jsonl
+df5c98d565afb717f078f7fa35a5cdd073de96043637406b276ef2c09617ccb8  /home/gpuuser12/AGENTRUN_HPC/finalize/AGENTRUN/training/training_data.jsonl
+== HF cache
+blobs
+CACHEDIR.TAG
+models--BAAI--bge-small-en-v1.5
+models--deepseek-ai--DeepSeek-Coder-V2-Lite-Instruct
+models--meta-llama--Llama-3.1-8B-Instruct
+models--meta-llama--Llama-3.2-3B-Instruct
+models--Qwen--Qwen2.5-14B-Instruct
+models--Qwen--Qwen2.5-1.5B-Instruct
+models--Qwen--Qwen2.5-3B-Instruct
+models--Qwen--Qwen2.5-7B-Instruct
+models--Qwen--Qwen2.5-Coder-7B-Instruct
+models--Qwen--Qwen3-8B
+models--sentence-transformers--all-MiniLM-L6-v2
+a09a35458c702b33eeacc393d103063234e8bc28
+== python envs
+/home/gpuuser12/AGENTRUN_HPC/20261111/environment/venv
+--- /home/gpuuser12/AGENTRUN_HPC/20261111/environment/venv/bin/python
+torch 2.15.0
+transformers 5.22.2
+peft 0.21.2
+bitsandbytes MISSING
+accelerate 1.15.0
+trl MISSING
+fastapi MISSING
+uvicorn MISSING
+mcp MISSING
+pydantic 2.14.3
+httpx MISSING
+python-dotenv MISSING
+requests 2.34.2
+google-genai MISSING
+numpy 2.5.4
+scipy 1.18.1
+datasets MISSING
+== internet from login node
+pypi 200
+open-meteo 200
+== done

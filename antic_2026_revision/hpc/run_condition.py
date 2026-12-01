@@ -53,6 +53,12 @@ def main():
 
     stack = os.path.abspath(args.stack_dir)
     out = os.path.abspath(args.out_dir)
+    # resolve every path BEFORE chdir (a relative cassette path once silently broke the tools)
+    args.cassette = os.path.abspath(args.cassette)
+    if args.heldout_file:
+        args.heldout_file = os.path.abspath(args.heldout_file)
+    if not os.path.isfile(args.cassette):
+        raise SystemExit(f"cassette not found: {args.cassette}")
     os.makedirs(out, exist_ok=True)
     sys.path.insert(0, stack)
     os.chdir(stack)  # ft_agent launches "mcp_server.py"-style scripts relative to cwd
@@ -126,6 +132,16 @@ def main():
 
     misses_path = os.environ["FIXTURE_MISS_LOG"]
     n_miss = sum(1 for _ in open(misses_path, encoding="utf-8")) if os.path.exists(misses_path) else 0
+    hits_path = os.environ["FIXTURE_HIT_LOG"]
+    hit_events = [json.loads(l) for l in open(hits_path, encoding="utf-8")] if os.path.exists(hits_path) else []
+    n_live = sum(1 for e in hit_events if e["result"] == "recorded")
+    n_replayed = sum(1 for e in hit_events if e["result"] == "hit")
+
+    # Sanity: every web_search call makes >=1 cassette event, every get_weather call >=1
+    # (geocode). Fewer events than calls means the tools failed outside the cassette.
+    n_provider_calls = sum(1 for r in results for tc in r.trace.tool_calls
+                           if tc.tool_name in ("web_search", "get_weather"))
+    fixture_events_ok = (n_live + n_replayed) >= n_provider_calls
 
     recs = []
     for r in results:
@@ -173,7 +189,10 @@ def main():
         "cassette": os.path.abspath(args.cassette),
         "cassette_sha256_at_end": sha256_file(args.cassette) if os.path.exists(args.cassette) else None,
         "fixture_misses": n_miss,
-        "valid": (n_miss == 0),
+        "fixture_live_captures_in_this_run": n_live,
+        "fixture_replays_in_this_run": n_replayed,
+        "provider_tool_calls": n_provider_calls,
+        "valid": (n_miss == 0 and fixture_events_ok),
         "total_tasks": len(recs),
         "passed": sum(1 for x in recs if x["success"]),
         "results": recs,
@@ -181,7 +200,7 @@ def main():
     with open(os.path.join(out, "results.json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump(payload, fh, indent=2, ensure_ascii=False)
     print(f"[{args.condition}/{args.run_id}] passed {payload['passed']}/{payload['total_tasks']} "
-          f"fixture_misses={n_miss} valid={payload['valid']}")
+          f"fixture_misses={n_miss} live_captures={n_live} replays={n_replayed} provider_calls={n_provider_calls} valid={payload['valid']}")
 
 
 if __name__ == "__main__":

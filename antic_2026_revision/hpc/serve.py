@@ -21,7 +21,6 @@ Hardware differs from the historical runs (L40 vs Colab T4). That is recorded
 in the run manifest and stated as a limitation; it is not hidden.
 """
 
-from __future__ import annotations
 
 import argparse
 import ast

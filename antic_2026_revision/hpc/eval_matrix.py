@@ -57,6 +57,11 @@ def main():
     args = ap.parse_args()
 
     here = os.path.dirname(os.path.abspath(__file__))
+    args.cassette = os.path.abspath(args.cassette)
+    args.stack_dir = os.path.abspath(args.stack_dir)
+    args.exp_dir = os.path.abspath(args.exp_dir)
+    if args.heldout_file:
+        args.heldout_file = os.path.abspath(args.heldout_file)
     conds = json.load(open(args.conditions, encoding="utf-8"))
     os.makedirs(args.exp_dir, exist_ok=True)
     url = f"http://127.0.0.1:{args.port}"
