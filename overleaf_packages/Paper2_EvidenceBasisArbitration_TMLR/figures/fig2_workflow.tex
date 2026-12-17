@@ -1,0 +1,22 @@
+% Figure 2 -- the arbitration workflow, in the order implemented by evarb/arbiter.py (arbitrate()).
+% All content is kept inside x in [8,148] so the picture sits squarely in the text block.
+\begin{figure}[t]
+\centering
+% Pre-rendered from figures/tikz_source/fig2_workflow.tex (TikZ externalize) so Overleaf compiles within its time limit.
+\includegraphics{figures/rendered/fig2_workflow.pdf}
+
+\vspace{1mm}
+\caption[Evarb-0.2 arbitration workflow]{%
+\textbf{The arbitration workflow.} Steps are applied in this order, the first whose condition holds decides, and a
+step that does not fire falls through to the next. Everything shown is implemented in \srcfile{evarb/arbiter.py};
+nothing in the figure is proposed future work. The design choice this paper tests is not the ordering --- which is
+close to standard bitemporal practice --- but the right-hand column: every outcome is accompanied by the
+\emph{basis} on which it was reached and a \emph{strength}, and the downstream policy may enforce only what that
+strength permits. Step 2 implements the benchmark's v2 semantics, under which a record that does not establish its
+own value leaves the established value standing.\\
+\emph{Accessible description:} a vertical chain of eight numbered tests, from the record group down to ``missing
+dates''; each test has an arrow to the right into the outcome it produces; a box at the bottom states that
+enforcement is gated on the strength attached to every outcome.\\
+\emph{Source:} \srcfile{evarb/arbiter.py}; \srcfile{EVIDENCE_ARBITRATION_SPEC.md} \S3--\S4.}
+\label{fig:workflow}
+\end{figure}

@@ -1,0 +1,21 @@
+% Figure 3 -- the ten implemented evidence bases, grouped by the strength they can carry.
+% Names, conditions and strengths are taken verbatim from EVIDENCE_ARBITRATION_SPEC.md section 3
+% (and evarb/arbiter.py). No basis is renamed, added or omitted.
+\begin{figure}[t]
+\centering
+% Pre-rendered from figures/tikz_source/fig3_bases.tex (TikZ externalize) so Overleaf compiles within its time limit.
+\includegraphics{figures/rendered/fig3_bases.pdf}
+
+\vspace{1mm}
+\caption[The ten evidence bases of Evarb-0.2]{%
+\textbf{The ten evidence bases, grouped by the strength they can carry.} Names and conditions are verbatim from
+the frozen specification; no basis is renamed, added or omitted. The left column is what gated enforcement acts on.
+Six of the ten bases appear in more than one column because their strength depends on their conditions --- a
+correction whose correcting record is the older one is demoted, an ordering by record date is demoted when the
+winning record's own text signals doubt, and a contradiction is demoted when any cue is present. This
+context-dependence is the reason the mechanism reports a basis and a strength rather than a verdict.\\
+\emph{Accessible description:} a three-column layout headed STRONG, MODERATE and NONE, holding seven, seven and two
+entries respectively; a brace marks the left column as the only one the gate admits.\\
+\emph{Source:} \srcfile{EVIDENCE_ARBITRATION_SPEC.md} \S3; \srcfile{evarb/arbiter.py}.}
+\label{fig:bases}
+\end{figure}

@@ -134,3 +134,9 @@ research/AGENTRUN_PUBLICATION_2026/PHASE5_PUBLICATION/**/*.log
 research/AGENTRUN_PUBLICATION_2026/PHASE5_PUBLICATION/**/*.out
 research/AGENTRUN_PUBLICATION_2026/PHASE5_PUBLICATION/**/*.toc
 research/AGENTRUN_PUBLICATION_2026/PHASE5_PUBLICATION/**/*.blg
+# secrets (added before laptop move)
+.env.*
+*.pem
+*.key
+token.json
+!.env.example

@@ -1,0 +1,25 @@
+% Figure 1 -- system architecture. Drawn from the implementation: memlab (harness, tools, scorer),
+% evarb/{arbiter,policy,render,clients}.py, agentrun_v2.parser, scripts/run_p2.py.
+% Explicit mm coordinates: nothing overlaps, nothing leaves the text block.
+\begin{figure}[t]
+\centering
+% Pre-rendered from figures/tikz_source/fig1_architecture.tex (TikZ externalize) so Overleaf compiles within its time limit.
+\includegraphics{figures/rendered/fig1_architecture.pdf}
+
+\vspace{1mm}
+\caption[AGENTRUN / Evarb system architecture]{%
+\textbf{System architecture.} Everything the study varies lives in the two shaded components. The
+\emph{arbiter} decides what the agent is told about a group of records --- a status, the evidence basis for that
+status, and a strength. The \emph{policy} decides what happens when the agent's submission disagrees with the
+arbitration: it may send at most one reversible notice, and it enforces only when the resolution's strength passes
+the gate. The store, the retrieval function, the tool schemas, the prompts and the scorer are identical in all
+twelve conditions. Advisory conditions keep the arbiter and disable the policy; ungated conditions widen the gate
+to accept moderate strength as well as strong.\\
+\emph{Accessible description:} a left-to-right control flow along the top (task, agent, submission, policy, final
+answer); a lower band in which the memory store feeds search and search feeds the arbiter, which both returns
+labelled records to the agent and sends its resolution to the policy; below the policy a strength gate either
+issues one notice, which returns to the agent along the top of the figure, or lets the submission stand.\\
+\emph{Source:} drawn from the implementation (\texttt{memlab}, \texttt{evarb/\{arbiter,policy,render\}.py},
+\srcfile{scripts/run_p2.py}); no component is hypothetical.}
+\label{fig:architecture}
+\end{figure}

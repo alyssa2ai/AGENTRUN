@@ -1,0 +1,866 @@
+{
+ "companies": [
+  {
+   "ceo": "Bruno Ilvaro",
+   "employees": 30983,
+   "founded": 2007,
+   "hq_town": "Ropouv",
+   "name": "Brougul Freight",
+   "product": "Tamsin 70",
+   "product_price_usd": 4567,
+   "sector": "textile dyes"
+  },
+  {
+   "ceo": "Ines Dovanek",
+   "employees": 29859,
+   "founded": 2006,
+   "hq_town": "Zulork",
+   "name": "Nithouth Textiles",
+   "product": "Kestrel 53",
+   "product_price_usd": 3527,
+   "sector": "textile dyes"
+  },
+  {
+   "ceo": "Ines Nostimov",
+   "employees": 28064,
+   "founded": 1997,
+   "hq_town": "Veloufiv",
+   "name": "Faepaend Dynamics",
+   "product": "Kestrel 65",
+   "product_price_usd": 4931,
+   "sector": "textile dyes"
+  },
+  {
+   "ceo": "Chiara Heskener",
+   "employees": 48622,
+   "founded": 1964,
+   "hq_town": "Brolaend",
+   "name": "Tiobrael Ceramics",
+   "product": "Pallas 66",
+   "product_price_usd": 2878,
+   "sector": "soil sensors"
+  },
+  {
+   "ceo": "Jonah Zarvuvia",
+   "employees": 7436,
+   "founded": 1956,
+   "hq_town": "Cagil",
+   "name": "Guskaex Ceramics",
+   "product": "Cobalt 60",
+   "product_price_usd": 821,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Bruno Eskesko",
+   "employees": 20386,
+   "founded": 1953,
+   "hq_town": "Doskal",
+   "name": "Triothioth Freight",
+   "product": "Lattice 48",
+   "product_price_usd": 327,
+   "sector": "battery recycling"
+  },
+  {
+   "ceo": "Tara Kozmoril",
+   "employees": 58514,
+   "founded": 1981,
+   "hq_town": "Triozerk",
+   "name": "Tumir Freight",
+   "product": "Kestrel 85",
+   "product_price_usd": 1435,
+   "sector": "battery recycling"
+  },
+  {
+   "ceo": "Tara Brevimov",
+   "employees": 36930,
+   "founded": 2020,
+   "hq_town": "Sufaelt",
+   "name": "Quavaex Robotics",
+   "product": "Lattice 27",
+   "product_price_usd": 2399,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Farah Brevaro",
+   "employees": 49535,
+   "founded": 2019,
+   "hq_town": "Doskal",
+   "name": "Coulast Works",
+   "product": "Tessel 13",
+   "product_price_usd": 334,
+   "sector": "cold-chain logistics"
+  },
+  {
+   "ceo": "Bruno Orvosz",
+   "employees": 55756,
+   "founded": 2005,
+   "hq_town": "Zulork",
+   "name": "Tratroush Freight",
+   "product": "Lattice 74",
+   "product_price_usd": 3482,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Jonah Dovimov",
+   "employees": 40444,
+   "founded": 1990,
+   "hq_town": "Bripaelt",
+   "name": "Cezult Textiles",
+   "product": "Cobalt 62",
+   "product_price_usd": 190,
+   "sector": "cold-chain logistics"
+  },
+  {
+   "ceo": "Asha Voskaqua",
+   "employees": 43700,
+   "founded": 2016,
+   "hq_town": "Kapaend",
+   "name": "Kugaev Labs",
+   "product": "Cobalt 13",
+   "product_price_usd": 4816,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Oona Voskener",
+   "employees": 16588,
+   "founded": 2018,
+   "hq_town": "Nosaelt",
+   "name": "Nequust Textiles",
+   "product": "Tessel 5",
+   "product_price_usd": 2366,
+   "sector": "soil sensors"
+  },
+  {
+   "ceo": "Soren Kozmuvia",
+   "employees": 32489,
+   "founded": 1973,
+   "hq_town": "Bripaelt",
+   "name": "Koloust Ceramics",
+   "product": "Cobalt 43",
+   "product_price_usd": 4295,
+   "sector": "cold-chain logistics"
+  },
+  {
+   "ceo": "Chiara Calvilde",
+   "employees": 28567,
+   "founded": 2017,
+   "hq_town": "Ropouv",
+   "name": "Veliozil Dynamics",
+   "product": "Cobalt 98",
+   "product_price_usd": 2045,
+   "sector": "soil sensors"
+  },
+  {
+   "ceo": "Soren Fyrunda",
+   "employees": 55629,
+   "founded": 2011,
+   "hq_town": "Veloufiv",
+   "name": "Varix Foods",
+   "product": "Nimbus 63",
+   "product_price_usd": 171,
+   "sector": "satellite antennas"
+  },
+  {
+   "ceo": "Vera Voskekka",
+   "employees": 42487,
+   "founded": 1983,
+   "hq_town": "Briovom",
+   "name": "Doumen Ceramics",
+   "product": "Pallas 98",
+   "product_price_usd": 1312,
+   "sector": "bicycle components"
+  },
+  {
+   "ceo": "Soren Calvaro",
+   "employees": 59390,
+   "founded": 1978,
+   "hq_town": "Thoskael",
+   "name": "Quiomon Dynamics",
+   "product": "Ember 44",
+   "product_price_usd": 2244,
+   "sector": "precision optics"
+  },
+  {
+   "ceo": "Lior Paskuvia",
+   "employees": 55067,
+   "founded": 1955,
+   "hq_town": "Veloufiv",
+   "name": "Brefil Robotics",
+   "product": "Orrin 7",
+   "product_price_usd": 474,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Mira Dovaqua",
+   "employees": 33490,
+   "founded": 1993,
+   "hq_town": "Gudilt",
+   "name": "Mecir Systems",
+   "product": "Sable 12",
+   "product_price_usd": 273,
+   "sector": "battery recycling"
+  },
+  {
+   "ceo": "Asha Abrunda",
+   "employees": 7410,
+   "founded": 2021,
+   "hq_town": "Cagil",
+   "name": "Zousoul Textiles",
+   "product": "Lumen 32",
+   "product_price_usd": 1931,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Dmitri Zarvoril",
+   "employees": 39978,
+   "founded": 1959,
+   "hq_town": "Ciogaesh",
+   "name": "Gelolt Foods",
+   "product": "Kestrel 90",
+   "product_price_usd": 3088,
+   "sector": "battery recycling"
+  },
+  {
+   "ceo": "Tara Calvekka",
+   "employees": 43511,
+   "founded": 2005,
+   "hq_town": "Doskal",
+   "name": "Zadouv Optics",
+   "product": "Pallas 11",
+   "product_price_usd": 2607,
+   "sector": "precision optics"
+  },
+  {
+   "ceo": "Tara Ilvekka",
+   "employees": 9135,
+   "founded": 2020,
+   "hq_town": "Triovelion",
+   "name": "Velaethior Foods",
+   "product": "Lumen 26",
+   "product_price_usd": 3980,
+   "sector": "textile dyes"
+  },
+  {
+   "ceo": "Vera Heskuvia",
+   "employees": 6508,
+   "founded": 1971,
+   "hq_town": "Sadaer",
+   "name": "Mipouth Ceramics",
+   "product": "Wren 13",
+   "product_price_usd": 3981,
+   "sector": "bicycle components"
+  },
+  {
+   "ceo": "Wim Svelener",
+   "employees": 41301,
+   "founded": 2018,
+   "hq_town": "Ciogaesh",
+   "name": "Trovelaer Ceramics",
+   "product": "Zephyr 58",
+   "product_price_usd": 3917,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Asha Fyresko",
+   "employees": 50756,
+   "founded": 1964,
+   "hq_town": "Tavaer",
+   "name": "Paskom Foods",
+   "product": "Cobalt 72",
+   "product_price_usd": 4693,
+   "sector": "cold-chain logistics"
+  },
+  {
+   "ceo": "Lior Kozmosz",
+   "employees": 54552,
+   "founded": 1985,
+   "hq_town": "Sufaelt",
+   "name": "Kiogil Freight",
+   "product": "Zephyr 68",
+   "product_price_usd": 1357,
+   "sector": "precision optics"
+  },
+  {
+   "ceo": "Pavel Brevuvia",
+   "employees": 24559,
+   "founded": 1991,
+   "hq_town": "Futhen",
+   "name": "Samouv Foods",
+   "product": "Tamsin 86",
+   "product_price_usd": 2246,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Bruno Mirvilde",
+   "employees": 22691,
+   "founded": 1952,
+   "hq_town": "Cuvesh",
+   "name": "Brivelaen Works",
+   "product": "Verge 55",
+   "product_price_usd": 2777,
+   "sector": "bicycle components"
+  },
+  {
+   "ceo": "Goran Ruskekka",
+   "employees": 57734,
+   "founded": 1956,
+   "hq_town": "Triovelion",
+   "name": "Kamund Ceramics",
+   "product": "Lumen 78",
+   "product_price_usd": 2525,
+   "sector": "warehouse robots"
+  },
+  {
+   "ceo": "Asha Ruskesko",
+   "employees": 45465,
+   "founded": 2014,
+   "hq_town": "Fanilt",
+   "name": "Gioskirk Dynamics",
+   "product": "Lattice 52",
+   "product_price_usd": 2115,
+   "sector": "soil sensors"
+  },
+  {
+   "ceo": "Lior Laszunda",
+   "employees": 21683,
+   "founded": 1953,
+   "hq_town": "Veliokum",
+   "name": "Legult Dynamics",
+   "product": "Halcyon 69",
+   "product_price_usd": 3333,
+   "sector": "battery recycling"
+  },
+  {
+   "ceo": "Vera Nostaro",
+   "employees": 6625,
+   "founded": 1978,
+   "hq_town": "Sadaer",
+   "name": "Nagun Optics",
+   "product": "Marrow 34",
+   "product_price_usd": 2521,
+   "sector": "soil sensors"
+  },
+  {
+   "ceo": "Jonah Dovunda",
+   "employees": 23255,
+   "founded": 1976,
+   "hq_town": "Triovelion",
+   "name": "Poubraer Optics",
+   "product": "Pallas 3",
+   "product_price_usd": 223,
+   "sector": "textile dyes"
+  },
+  {
+   "ceo": "Dmitri Ruskaqua",
+   "employees": 39686,
+   "founded": 2000,
+   "hq_town": "Tavaer",
+   "name": "Votriost Freight",
+   "product": "Marrow 54",
+   "product_price_usd": 3092,
+   "sector": "battery recycling"
+  },
+  {
+   "ceo": "Kavya Garvilde",
+   "employees": 57693,
+   "founded": 1955,
+   "hq_town": "Cagil",
+   "name": "Riskan Dynamics",
+   "product": "Orrin 12",
+   "product_price_usd": 79,
+   "sector": "battery recycling"
+  },
+  {
+   "ceo": "Nikhil Calvosz",
+   "employees": 46694,
+   "founded": 1999,
+   "hq_town": "Cicalt",
+   "name": "Pavust Foods",
+   "product": "Ember 76",
+   "product_price_usd": 345,
+   "sector": "soil sensors"
+  },
+  {
+   "ceo": "Jonah Mirvimov",
+   "employees": 42455,
+   "founded": 2006,
+   "hq_town": "Travelom",
+   "name": "Pougark Dynamics",
+   "product": "Quill 84",
+   "product_price_usd": 3003,
+   "sector": "textile dyes"
+  },
+  {
+   "ceo": "Oona Svelaro",
+   "employees": 56693,
+   "founded": 1954,
+   "hq_town": "Gaesom",
+   "name": "Thaedoush Optics",
+   "product": "Nimbus 84",
+   "product_price_usd": 4543,
+   "sector": "soil sensors"
+  },
+  {
+   "ceo": "Soren Kozmaro",
+   "employees": 22504,
+   "founded": 1962,
+   "hq_town": "Lukix",
+   "name": "Ziotav Foods",
+   "product": "Marrow 30",
+   "product_price_usd": 3472,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Nikhil Mirvesko",
+   "employees": 413,
+   "founded": 1953,
+   "hq_town": "Doskal",
+   "name": "Velesaelt Foods",
+   "product": "Lattice 36",
+   "product_price_usd": 2381,
+   "sector": "cold-chain logistics"
+  },
+  {
+   "ceo": "Goran Ilvaqua",
+   "employees": 50261,
+   "founded": 2018,
+   "hq_town": "Veliokum",
+   "name": "Fuquaem Systems",
+   "product": "Sable 51",
+   "product_price_usd": 2108,
+   "sector": "bicycle components"
+  },
+  {
+   "ceo": "Soren Calvener",
+   "employees": 59072,
+   "founded": 1964,
+   "hq_town": "Zulork",
+   "name": "Lionin Ceramics",
+   "product": "Brisk 24",
+   "product_price_usd": 2659,
+   "sector": "industrial ceramics"
+  },
+  {
+   "ceo": "Vera Orvaqua",
+   "employees": 4306,
+   "founded": 2021,
+   "hq_town": "Brolaend",
+   "name": "Velaliosh Ceramics",
+   "product": "Tessel 88",
+   "product_price_usd": 1807,
+   "sector": "warehouse robots"
+  },
+  {
+   "ceo": "Wim Paskunda",
+   "employees": 48681,
+   "founded": 1979,
+   "hq_town": "Zoudul",
+   "name": "Doskosh Systems",
+   "product": "Juniper 67",
+   "product_price_usd": 1539,
+   "sector": "warehouse robots"
+  },
+  {
+   "ceo": "Ines Kozmimov",
+   "employees": 46556,
+   "founded": 2004,
+   "hq_town": "Pomund",
+   "name": "Quavelouth Systems",
+   "product": "Ember 82",
+   "product_price_usd": 3853,
+   "sector": "precision optics"
+  },
+  {
+   "ceo": "Goran Eskunda",
+   "employees": 55628,
+   "founded": 1957,
+   "hq_town": "Skipul",
+   "name": "Saevelast Dynamics",
+   "product": "Kestrel 49",
+   "product_price_usd": 4233,
+   "sector": "warehouse robots"
+  },
+  {
+   "ceo": "Soren Abrilde",
+   "employees": 15365,
+   "founded": 1993,
+   "hq_town": "Triovelion",
+   "name": "Skivelor Labs",
+   "product": "Ember 94",
+   "product_price_usd": 595,
+   "sector": "precision optics"
+  },
+  {
+   "ceo": "Bruno Mirvanek",
+   "employees": 25647,
+   "founded": 1954,
+   "hq_town": "Tavaer",
+   "name": "Treskolt Ceramics",
+   "product": "Ostrel 4",
+   "product_price_usd": 4738,
+   "sector": "industrial ceramics"
+  }
+ ],
+ "towns": [
+  {
+   "elevation_m": 1105,
+   "founded": 1874,
+   "mayor": "Rhea Svelunda",
+   "name": "Gioskush",
+   "population": 107323,
+   "region": "the Northmarch",
+   "river": "Sarrow"
+  },
+  {
+   "elevation_m": 1476,
+   "founded": 1516,
+   "mayor": "Vera Orvimov",
+   "name": "Cicalt",
+   "population": 499028,
+   "region": "Upper Ommen",
+   "river": "Sarrow"
+  },
+  {
+   "elevation_m": 118,
+   "founded": 1505,
+   "mayor": "Hana Svelekka",
+   "name": "Triozerk",
+   "population": 445074,
+   "region": "the Pellam Highlands",
+   "river": "Ellow"
+  },
+  {
+   "elevation_m": 1652,
+   "founded": 1939,
+   "mayor": "Chiara Travesko",
+   "name": "Thoskael",
+   "population": 268246,
+   "region": "the Northmarch",
+   "river": "Drumal"
+  },
+  {
+   "elevation_m": 1907,
+   "founded": 1930,
+   "mayor": "Dmitri Laszimov",
+   "name": "Zoudul",
+   "population": 170826,
+   "region": "Calder Province",
+   "river": "Varra"
+  },
+  {
+   "elevation_m": 269,
+   "founded": 1712,
+   "mayor": "Wim Nostaqua",
+   "name": "Sadaer",
+   "population": 70006,
+   "region": "Vesk Valley",
+   "river": "Marn"
+  },
+  {
+   "elevation_m": 261,
+   "founded": 1781,
+   "mayor": "Oona Laszilde",
+   "name": "Gioquelt",
+   "population": 328832,
+   "region": "the Northmarch",
+   "river": "Oskel"
+  },
+  {
+   "elevation_m": 1774,
+   "founded": 1176,
+   "mayor": "Mira Ruskoril",
+   "name": "Gouvelaex",
+   "population": 683876,
+   "region": "the Saltreach coast",
+   "river": "Quessel"
+  },
+  {
+   "elevation_m": 805,
+   "founded": 1563,
+   "mayor": "Zeno Svelilde",
+   "name": "Cuvesh",
+   "population": 426966,
+   "region": "the Pellam Highlands",
+   "river": "Drumal"
+  },
+  {
+   "elevation_m": 984,
+   "founded": 1568,
+   "mayor": "Yara Garvuvia",
+   "name": "Brolaend",
+   "population": 27992,
+   "region": "Calder Province",
+   "river": "Ellow"
+  },
+  {
+   "elevation_m": 804,
+   "founded": 1828,
+   "mayor": "Chiara Garvener",
+   "name": "Travelom",
+   "population": 459576,
+   "region": "the Northmarch",
+   "river": "Varra"
+  },
+  {
+   "elevation_m": 105,
+   "founded": 1719,
+   "mayor": "Umar Paskoril",
+   "name": "Fanilt",
+   "population": 681229,
+   "region": "the Pellam Highlands",
+   "river": "Drumal"
+  },
+  {
+   "elevation_m": 668,
+   "founded": 1715,
+   "mayor": "Wim Nostoril",
+   "name": "Gaesom",
+   "population": 448262,
+   "region": "Calder Province",
+   "river": "Oskel"
+  },
+  {
+   "elevation_m": 2331,
+   "founded": 1525,
+   "mayor": "Vera Mirvener",
+   "name": "Cagil",
+   "population": 428312,
+   "region": "Vesk Valley",
+   "river": "Drumal"
+  },
+  {
+   "elevation_m": 600,
+   "founded": 1407,
+   "mayor": "Zeno Eskosz",
+   "name": "Ropouv",
+   "population": 557864,
+   "region": "Upper Ommen",
+   "river": "Fendle"
+  },
+  {
+   "elevation_m": 1746,
+   "founded": 1861,
+   "mayor": "Pavel Mirvuvia",
+   "name": "Trataesh",
+   "population": 486046,
+   "region": "Vesk Valley",
+   "river": "Marn"
+  },
+  {
+   "elevation_m": 305,
+   "founded": 1261,
+   "mayor": "Bruno Zarvimov",
+   "name": "Futhen",
+   "population": 412486,
+   "region": "the Northmarch",
+   "river": "Ellow"
+  },
+  {
+   "elevation_m": 1683,
+   "founded": 1628,
+   "mayor": "Zeno Heskoril",
+   "name": "Bripaelt",
+   "population": 540829,
+   "region": "the Pellam Highlands",
+   "river": "Marn"
+  },
+  {
+   "elevation_m": 2189,
+   "founded": 1558,
+   "mayor": "Chiara Ilvilde",
+   "name": "Nosaelt",
+   "population": 414556,
+   "region": "Vesk Valley",
+   "river": "Ellow"
+  },
+  {
+   "elevation_m": 215,
+   "founded": 1201,
+   "mayor": "Tara Ruskunda",
+   "name": "Triovelion",
+   "population": 417368,
+   "region": "Calder Province",
+   "river": "Fendle"
+  },
+  {
+   "elevation_m": 1275,
+   "founded": 1578,
+   "mayor": "Elif Ilvener",
+   "name": "Tavaer",
+   "population": 697658,
+   "region": "the Saltreach coast",
+   "river": "Tessaly"
+  },
+  {
+   "elevation_m": 870,
+   "founded": 1582,
+   "mayor": "Vera Ilvesko",
+   "name": "Gudilt",
+   "population": 400800,
+   "region": "Upper Ommen",
+   "river": "Varra"
+  },
+  {
+   "elevation_m": 1570,
+   "founded": 1725,
+   "mayor": "Farah Abroril",
+   "name": "Quaequim",
+   "population": 760622,
+   "region": "Upper Ommen",
+   "river": "Oskel"
+  },
+  {
+   "elevation_m": 1481,
+   "founded": 1469,
+   "mayor": "Chiara Laszesko",
+   "name": "Veliokum",
+   "population": 371232,
+   "region": "the Saltreach coast",
+   "river": "Fendle"
+  },
+  {
+   "elevation_m": 2234,
+   "founded": 1590,
+   "mayor": "Rhea Eskanek",
+   "name": "Kapaend",
+   "population": 718250,
+   "region": "Calder Province",
+   "river": "Quessel"
+  },
+  {
+   "elevation_m": 1272,
+   "founded": 1949,
+   "mayor": "Wim Abraro",
+   "name": "Kavelark",
+   "population": 128583,
+   "region": "the Northmarch",
+   "river": "Fendle"
+  },
+  {
+   "elevation_m": 1738,
+   "founded": 1404,
+   "mayor": "Oona Heskanek",
+   "name": "Skipul",
+   "population": 375054,
+   "region": "the Northmarch",
+   "river": "Quessel"
+  },
+  {
+   "elevation_m": 1295,
+   "founded": 1598,
+   "mayor": "Nikhil Fyranek",
+   "name": "Ciogaesh",
+   "population": 758081,
+   "region": "the Pellam Highlands",
+   "river": "Varra"
+  },
+  {
+   "elevation_m": 690,
+   "founded": 1794,
+   "mayor": "Zeno Kozmener",
+   "name": "Zulork",
+   "population": 219826,
+   "region": "the Northmarch",
+   "river": "Varra"
+  },
+  {
+   "elevation_m": 1559,
+   "founded": 1211,
+   "mayor": "Vera Fyraro",
+   "name": "Briovom",
+   "population": 633213,
+   "region": "Vesk Valley",
+   "river": "Ellow"
+  },
+  {
+   "elevation_m": 532,
+   "founded": 1715,
+   "mayor": "Lior Voskunda",
+   "name": "Naliosh",
+   "population": 455755,
+   "region": "Upper Ommen",
+   "river": "Varra"
+  },
+  {
+   "elevation_m": 460,
+   "founded": 1672,
+   "mayor": "Ines Dovoril",
+   "name": "Soufaex",
+   "population": 243693,
+   "region": "Calder Province",
+   "river": "Sarrow"
+  },
+  {
+   "elevation_m": 1701,
+   "founded": 1516,
+   "mayor": "Bruno Fyruvia",
+   "name": "Trozioth",
+   "population": 209635,
+   "region": "the Pellam Highlands",
+   "river": "Marn"
+  },
+  {
+   "elevation_m": 484,
+   "founded": 1378,
+   "mayor": "Nikhil Voskaro",
+   "name": "Skabraev",
+   "population": 232587,
+   "region": "Calder Province",
+   "river": "Marn"
+  },
+  {
+   "elevation_m": 1287,
+   "founded": 1523,
+   "mayor": "Jonah Voskimov",
+   "name": "Pomund",
+   "population": 866996,
+   "region": "the Northmarch",
+   "river": "Varra"
+  },
+  {
+   "elevation_m": 1769,
+   "founded": 1733,
+   "mayor": "Umar Brevoril",
+   "name": "Sufaelt",
+   "population": 651394,
+   "region": "the Pellam Highlands",
+   "river": "Tessaly"
+  },
+  {
+   "elevation_m": 2337,
+   "founded": 1267,
+   "mayor": "Nikhil Orvaro",
+   "name": "Lukix",
+   "population": 664795,
+   "region": "Upper Ommen",
+   "river": "Ellow"
+  },
+  {
+   "elevation_m": 1729,
+   "founded": 1646,
+   "mayor": "Goran Laszaro",
+   "name": "Veloufiv",
+   "population": 722088,
+   "region": "the Northmarch",
+   "river": "Ellow"
+  },
+  {
+   "elevation_m": 2204,
+   "founded": 1529,
+   "mayor": "Yara Ruskuvia",
+   "name": "Vapoun",
+   "population": 75090,
+   "region": "Vesk Valley",
+   "river": "Marn"
+  },
+  {
+   "elevation_m": 2397,
+   "founded": 1328,
+   "mayor": "Tara Calvesko",
+   "name": "Doskal",
+   "population": 630362,
+   "region": "Calder Province",
+   "river": "Varra"
+  }
+ ]
+}

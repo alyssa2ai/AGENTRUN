@@ -1,0 +1,25 @@
+% Figure 9 -- the integrity chain, from freeze to published numbers. No infrastructure addresses or account
+% names appear; hosts are referred to by role only.
+\begin{figure}[t]
+\centering
+% Pre-rendered from figures/tikz_source/fig9_integrity.tex (TikZ externalize) so Overleaf compiles within its time limit.
+\includegraphics{figures/rendered/fig9_integrity.pdf}
+
+\vspace{1mm}
+\caption[Experimental integrity chain]{%
+\textbf{The integrity chain.} Each stage has a check that must pass before the next begins, and the checks on the
+first three stages were re-run at every one of the 20 job starts rather than once at the end: all 20 reported zero
+mechanism-file mismatches and the same pre-registration hash. The gates before analysis verify that all 18 cells
+finished, that each holds exactly 268 $\times$ 12 unique (task, condition) pairs with no duplicate and no
+unparsable line, that every cell's last job exited cleanly, and that the recorded run identity --- model, snapshot,
+decoding, seed, dtype, parser, framework versions, and the hashes of all 14 mechanism files --- is identical across
+every start of a cell. One deviation is recorded rather than smoothed over: an unplanned reboot interrupted two
+cells, which resumed after the damaged tail of each file was quarantined, and a separate reporting-only check
+documents the resulting platform transition (\Cref{sec:limitations}). Host names and addresses are deliberately
+absent from this figure and from the released artifacts.\\
+\emph{Accessible description:} a five-stage left-to-right chain, each stage with a check box beneath it, plus a
+recovery note under the run stage and a final hash manifest.\\
+\emph{Source:} \srcfile{PHASE3/scripts/finalize_gates.py}, \texttt{verify\_phase3.py},
+\texttt{platform\_continuity.py}; \srcfile{PHASE3/PHASE3_SHA256_MANIFEST.txt}.}
+\label{fig:integrity}
+\end{figure}

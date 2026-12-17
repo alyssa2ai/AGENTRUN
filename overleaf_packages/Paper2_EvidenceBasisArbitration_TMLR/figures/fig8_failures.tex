@@ -1,0 +1,26 @@
+% Figure 8 -- observed failure categories by condition.
+% Data: figures/data/fig8_failure_mix.dat, from PHASE3/results/per_model_config.csv (primary models).
+\begin{figure}[t]
+\centering
+% Pre-rendered from figures/tikz_source/fig8_failures.tex (TikZ externalize) so Overleaf compiles within its time limit.
+\includegraphics{figures/rendered/fig8_failures.pdf}
+
+\vspace{4mm}
+\caption[Observed failure categories by condition]{%
+\textbf{Where the failures go.} Outcome rates from the frozen scorer, pooled over the four primary models and four
+decodings ($n=4288$ runs per condition). Only \emph{observed} categories are shown; each is a rate over all runs,
+and because the scorer's categories are not mutually exclusive the five bands do not sum to 100\% --- the
+remainder (step-limit exhaustion, stale values counted inside ``harmful'', and unclassified residue) is omitted
+rather than invented. Three readings matter. Metadata labels (\cond{G}) leave the agent \emph{worse} than no labels
+(\cond{B}): more false conflicts and more harm. Enforcing record-derived labels (\cond{R}, \cond{RT}) produces the
+largest harmful bands in the study. And the residual failure of the proposed condition \cond{EBG} is
+over-conservatism --- 20.2\% false conflicts and 11.5\% unnecessary abstentions --- against 3.1\% harm; the
+mechanism moved errors where it was designed to move them, which is a claim about direction, not about whether
+that is the right place for them.\\
+\emph{Accessible description:} twelve stacked bars; the correct band is largest for \cond{EBG-all} and
+\cond{EBG}, while the hatched harmful band is widest for \cond{RT}, \cond{LG} and \cond{R} and almost invisible for
+\cond{EB} and \cond{EBG}.\\
+\emph{Source:} \srcfile{PHASE3/results/per_model_config.csv}; plotted from
+\srcfile{figures/data/fig8_failure_mix.dat}.}
+\label{fig:failures}
+\end{figure}

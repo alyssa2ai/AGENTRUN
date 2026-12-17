@@ -1,0 +1,23 @@
+% Figure 4 -- experimental design: the sealed benchmark, the 18-cell run matrix, and the analysis arms.
+% Counts from PHASE3/PHASE3_DECISIONS.json, PHASE3/ANALYSIS/COMPLETENESS.json and PHASE2/FREEZE_eval3.json.
+\begin{figure}[t]
+\centering
+% Pre-rendered from figures/tikz_source/fig4_design.tex (TikZ externalize) so Overleaf compiles within its time limit.
+\includegraphics{figures/rendered/fig4_design.pdf}
+
+\vspace{1mm}
+\caption[Experimental design]{%
+\textbf{Experimental design.} A sealed benchmark, a fully crossed run matrix, and four analysis arms that are kept
+separate throughout the paper. Every one of the six models ran all twelve conditions on all 268 tasks; the four
+primary models ran greedy decoding and three $T=0.7$ seeds, and the two secondary models ran greedy only and are
+never pooled with the primary ones. The matrix completed with no missing pair, no duplicate and no harness error,
+so the pre-registered missing-run rule never had to be applied. Only the first arm supports a confirmatory claim:
+the sensitivity analyses were pre-registered but are reported as sensitivity, and everything in the fourth arm is
+exploratory, with the two platform checks additionally post-hoc (\Cref{sec:statistics}).\\
+\emph{Accessible description:} three panels left to right --- the sealed benchmark, a six-by-four grid of cells in
+which the top four rows are full and the bottom two have only their first column filled, and a stack of four
+analysis arms.\\
+\emph{Source:} \srcfile{PHASE3/ANALYSIS/COMPLETENESS.json}; \srcfile{PHASE2/FREEZE_eval3.json};
+\srcfile{PHASE3/PHASE3_DECISIONS.json}.}
+\label{fig:design}
+\end{figure}

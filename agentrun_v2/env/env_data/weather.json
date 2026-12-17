@@ -1,0 +1,169 @@
+{
+ "_note": "Synthetic frozen fixture values, not observations.",
+ "readings": {
+  "Accra": {
+   "condition": "fog",
+   "temperature_c": 8.2
+  },
+  "Antwerp": {
+   "condition": "heavy rain",
+   "temperature_c": 21.7
+  },
+  "Bangalore": {
+   "condition": "overcast",
+   "temperature_c": 2.2
+  },
+  "Bergen": {
+   "condition": "fog",
+   "temperature_c": 14.8
+  },
+  "Bogotá": {
+   "condition": "moderate rain",
+   "temperature_c": 22.0
+  },
+  "Busan": {
+   "condition": "light drizzle",
+   "temperature_c": 37.9
+  },
+  "Cusco": {
+   "condition": "overcast",
+   "temperature_c": -7.8
+  },
+  "Córdoba": {
+   "condition": "clear sky",
+   "temperature_c": -8.5
+  },
+  "Dakar": {
+   "condition": "clear sky",
+   "temperature_c": -0.1
+  },
+  "Delhi": {
+   "condition": "fog",
+   "temperature_c": 18.9
+  },
+  "Gdańsk": {
+   "condition": "partly cloudy",
+   "temperature_c": 26.0
+  },
+  "Glasgow": {
+   "condition": "slight snow",
+   "temperature_c": -5.5
+  },
+  "Hanoi": {
+   "condition": "rain showers",
+   "temperature_c": 3.1
+  },
+  "Hiroshima": {
+   "condition": "slight rain",
+   "temperature_c": 3.8
+  },
+  "Hobart": {
+   "condition": "mainly clear",
+   "temperature_c": -10.9
+  },
+  "Kathmandu": {
+   "condition": "clear sky",
+   "temperature_c": 9.4
+  },
+  "Kochi": {
+   "condition": "clear sky",
+   "temperature_c": 32.5
+  },
+  "Kraków": {
+   "condition": "overcast",
+   "temperature_c": -1.4
+  },
+  "Lima": {
+   "condition": "fog",
+   "temperature_c": -5.2
+  },
+  "Ljubljana": {
+   "condition": "slight snow",
+   "temperature_c": -10.8
+  },
+  "London": {
+   "condition": "thunderstorm",
+   "temperature_c": 5.2
+  },
+  "Montreal": {
+   "condition": "fog",
+   "temperature_c": -7.2
+  },
+  "Mumbai": {
+   "condition": "clear sky",
+   "temperature_c": -0.9
+  },
+  "Muscat": {
+   "condition": "mainly clear",
+   "temperature_c": 23.2
+  },
+  "Nairobi": {
+   "condition": "slight snow",
+   "temperature_c": -7.1
+  },
+  "Osaka": {
+   "condition": "light drizzle",
+   "temperature_c": 26.4
+  },
+  "Oslo": {
+   "condition": "partly cloudy",
+   "temperature_c": -4.8
+  },
+  "Perth": {
+   "condition": "fog",
+   "temperature_c": 24.1
+  },
+  "Porto": {
+   "condition": "overcast",
+   "temperature_c": 23.8
+  },
+  "Quito": {
+   "condition": "thunderstorm",
+   "temperature_c": 28.7
+  },
+  "Riga": {
+   "condition": "overcast",
+   "temperature_c": 18.2
+  },
+  "Springfield": {
+   "condition": "thunderstorm",
+   "temperature_c": 17.3
+  },
+  "Tallinn": {
+   "condition": "fog",
+   "temperature_c": 33.3
+  },
+  "Tbilisi": {
+   "condition": "moderate rain",
+   "temperature_c": 21.5
+  },
+  "Tokyo": {
+   "condition": "clear sky",
+   "temperature_c": 7.9
+  },
+  "Tunis": {
+   "condition": "thunderstorm",
+   "temperature_c": 37.0
+  },
+  "Ulaanbaatar": {
+   "condition": "mainly clear",
+   "temperature_c": 32.6
+  },
+  "Valparaíso": {
+   "condition": "overcast",
+   "temperature_c": 2.7
+  },
+  "Vancouver": {
+   "condition": "fog",
+   "temperature_c": -3.1
+  },
+  "Windhoek": {
+   "condition": "mainly clear",
+   "temperature_c": 35.5
+  },
+  "Zagreb": {
+   "condition": "mainly clear",
+   "temperature_c": 16.6
+  }
+ }
+}

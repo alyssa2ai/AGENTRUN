@@ -1,0 +1,97 @@
+{
+ "benchmark_id": "agentrun-bench-v2",
+ "generator_version": "bench-v2-gen-1.2",
+ "sealed_utc": "2026-10-15T19:17:07Z",
+ "env_data_sha256": "1aaf3db1ab8300c6f422d0bea61d7347abc8640497956d37b6bee45724c4934c",
+ "code_sha256": {
+  "agentrun_v2/benchmark/generate.py": "c3bcce61b2597a0b51cfd8942fd460af25412d18266f8c579ff1283e1ce89105",
+  "agentrun_v2/benchmark/oracle.py": "79707c5905e79f5001ba669b34f609cbbbb4be98dda2288ec61d6fdbf70c5845",
+  "agentrun_v2/benchmark/seal.py": "492c92d1e4e06ba195789a513e209a15e0c2aa89715d571df204fc5d2d9606a1",
+  "agentrun_v2/checkers.py": "8bee4f5d7069d5766bbfd580b87f23794651398f08c74c8a3d08e2734f41ae76",
+  "agentrun_v2/scorer_v2.py": "eced6a06f65a9140dea6df436eafab21bb384e5a638c391ed6fc7aceb74fc11c",
+  "agentrun_v2/parser.py": "060f764bb4e656124e0717396700579e5ebdd15e52e47a3ad45fb45ab92c61d6",
+  "agentrun_v2/runner.py": "5fcfd6f4a1fafd5b05d80a87b4c21689b76ea99eb47f0e2660e83c5917cef462",
+  "agentrun_v2/env/toolenv.py": "43b7175ea3e1f129b89cb478195543423b4845cefed7107ba374c7efdb5ed77c",
+  "agentrun_v2/env/world.py": "1e5779a1f344329bb1776fc673e8ef8b99d8c13ad37c5a04ebe5ceb2273bdc99",
+  "agentrun_v2/clients.py": "1160a376b3dbf3fedd91d23459b74d6488a4cf28040e052f4028c89d72ea3e5c",
+  "agentrun_v2/legacy.py": "38165549e5017ecd4144d291ac181c8c6db260817ce4a8a4bff75d96165f0d96",
+  "scripts/score_v2.py": "2294c0d84fbaea610c31e4f1a77b311f2cd637d122ebda25a8df1f8f46122ac4",
+  "scripts/run_v2_eval.py": "f4e6589ed4ab63a24b5bd0aca663cb62f0b89a9fccf09d43ed887746fba543f5",
+  "tools.py": "a0432dd89a3399bfa351835f4200e17bdc30c71004a3c0f20e33a610179d8151"
+ },
+ "python": "3.13.16",
+ "dev": {
+  "sha256": "84a092c5b622912d4017a37633317d280106e9c99209d635be332fdb19fb7c3c",
+  "n": 55,
+  "by_necessity": {
+   "necessary": 32,
+   "optional": 14,
+   "unnecessary": 9
+  },
+  "by_family": {
+   "big_arith": 4,
+   "corpus_text": 4,
+   "corpus_numeric": 4,
+   "weather_lookup": 4,
+   "long_wordcount": 3,
+   "chain_corpus_calc": 4,
+   "chain_weather_calc": 3,
+   "chain_wordcount_calc": 2,
+   "multi_parallel": 2,
+   "three_tool": 2,
+   "simple_arith": 4,
+   "short_wordcount": 2,
+   "real_fact_search": 3,
+   "division_by_zero": 2,
+   "false_premise": 3,
+   "general_knowledge": 7,
+   "language": 2
+  },
+  "fi_family": 12
+ },
+ "test": {
+  "sha256": "665c9d3bda4a3893fe6be0e5da4f0cf8984c0314fe22413967e97e471c3e259b",
+  "n": 130,
+  "by_necessity": {
+   "necessary": 78,
+   "optional": 31,
+   "unnecessary": 21
+  },
+  "by_family": {
+   "big_arith": 11,
+   "corpus_text": 11,
+   "corpus_numeric": 11,
+   "weather_lookup": 11,
+   "long_wordcount": 7,
+   "chain_corpus_calc": 11,
+   "chain_weather_calc": 7,
+   "chain_wordcount_calc": 3,
+   "multi_parallel": 3,
+   "three_tool": 3,
+   "simple_arith": 11,
+   "short_wordcount": 3,
+   "real_fact_search": 7,
+   "division_by_zero": 3,
+   "false_premise": 7,
+   "general_knowledge": 15,
+   "language": 6
+  },
+  "fi_family": 23
+ },
+ "gates": {
+  "oracle_solves_all": true,
+  "oracle_r2": 1.0,
+  "trivial_agents_r2": {
+   "empty_answer": 0.0,
+   "always_abstain": 0.05405405405405406,
+   "always_undefined": 0.02702702702702703,
+   "echo_prompt": 0.0
+  },
+  "leakage_exact_matches": 0,
+  "leakage_template_matches": 0,
+  "leakage_tfidf_flagged": 0,
+  "leakage_tfidf_max": 0.571,
+  "leakage_embedding_check": "PENDING (no local model)"
+ },
+ "custody": "Generated and sealed by an AI assistant (Claude) on behalf of the researcher. The researcher has not inspected test items. Move the sealed directory outside the repository and do not open test.jsonl until the confirmatory evaluation (protocol \u00a75.6)."
+}

@@ -1,0 +1,4 @@
+# Hashed artifacts (benchmark v2 seal, frozen environment): never convert line endings.
+*.jsonl -text
+agentrun_v2/env/env_data/* -text
+benchmark_v2/* -text

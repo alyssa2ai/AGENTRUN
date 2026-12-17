@@ -1,0 +1,25 @@
+% Figure 7 -- per-model effects. Data: figures/data/fig7_ebg_rt.dat (and the three other contrasts).
+% Generated from PHASE3/ANALYSIS/CONFIRMATORY_primary_cells.json by figures_source/make_figure_data.py.
+\begin{figure}[t]
+\centering
+% Pre-rendered from figures/tikz_source/fig7_per_model.tex (TikZ externalize) so Overleaf compiles within its time limit.
+\includegraphics{figures/rendered/fig7_per_model.pdf}
+
+\vspace{-1mm}
+\caption[Per-model effects]{%
+\textbf{The effect holds for every model; the mechanism behind it does not.} Filled markers are the per-model
+EBG $-$ RT difference with its 95\% family bootstrap interval; open grey markers in (a) are the same model's
+EBG $-$ T, EBG $-$ LG and EBG $-$ B differences, shown for context. Per-model estimates are descriptive: the
+confirmatory claims rest on the pooled, family-clustered tests of \Cref{fig:forest}. \textbf{(a)} Success improves
+for all four models, but by $6.8$--$10.0$\pp{} for Llama-3.1-8B and Qwen2.5-3B against $25.0$--$26.6$\pp{} for
+Qwen2.5-7B and Qwen3-8B. \textbf{(b)} Harm falls by 24--28\pp{} for the three Qwen models but by only
+$0.3$\pp{} for Llama-3.1-8B, whose interval includes zero. That model abstains on 44.0\% of EBG runs and fails to
+format an answer on 11.1\%, so it produces almost no harmful answers under any condition and there is almost
+nothing for the mechanism to remove: its success gain comes from converting abstentions into answers, which is a
+different causal route from the one the hypotheses describe.\\
+\emph{Accessible description:} two dot-and-interval panels over four models; in (a) all intervals lie right of
+zero, in (b) three lie far left of zero and the fourth straddles it.\\
+\emph{Source:} \srcfile{PHASE3/ANALYSIS/CONFIRMATORY_primary_cells.json}; plotted from
+\srcfile{figures/data/fig7_ebg_rt.dat}.}
+\label{fig:permodel}
+\end{figure}
